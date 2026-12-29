@@ -8,10 +8,41 @@
 </head>
 <body>
 
-<a href="index.html" class="voltar">← Voltar à biblioteca</a>
+<div class="leitor-topbar">
+  <a href="index.html" class="voltar">← Voltar</a>
 
-<main id="conteudoLivro"></main>
+  <button type="button" id="btnToggleSumario" class="leitor-btn">☰ Capítulos</button>
 
+  <input type="search" id="buscaLivro" class="busca-livro" placeholder="Buscar palavra-chave no livro...">
+
+  <button type="button" id="btnModoLeitura" class="leitor-btn ativo">📖 Páginas</button>
+
+  <div class="seletor-tema" role="group" aria-label="Tema de leitura">
+    <button type="button" class="leitor-btn" data-set-tema="branco" title="Tema branco">Branco</button>
+    <button type="button" class="leitor-btn" data-set-tema="sepia" title="Amarelo (papel antigo)">Papel</button>
+    <button type="button" class="leitor-btn" data-set-tema="preto" title="Tema preto">Preto</button>
+  </div>
+</div>
+
+<div class="leitor-layout">
+  <aside id="sumarioLateral" class="sumario-lateral">
+    <div class="sumario-topo">
+      <strong>Sumário</strong>
+      <button type="button" id="btnFecharSumario" class="fechar-sumario">×</button>
+    </div>
+    <nav id="listaSumario"></nav>
+  </aside>
+
+  <div class="leitor-principal">
+    <main id="conteudoLivro"></main>
+
+    <nav id="paginacaoLivro" class="paginacao-livro">
+      <button type="button" id="btnPagAnterior" class="leitor-btn">← Página anterior</button>
+      <span id="infoPagina" class="info-pagina">Página 1 de 1</span>
+      <button type="button" id="btnPagProxima" class="leitor-btn">Próxima página →</button>
+    </nav>
+  </div>
+</div>
 
 <!-- MODAL -->
 <div id="modal" class="modal">
@@ -22,11 +53,12 @@
   </div>
 </div>
 
+<!-- Mantenha Livros/Livros.js antes se estiver usando ele -->
 <script src="Livros/Livros.js"></script>
 <script src="Livros/Budismo.js"></script>
-<script src="Livros/Viking.js"></script>
 <script src="Livros/Mesopotanica.js"></script>
-<Script src="Livros/Grecia.js"></Script>
+<script src="Livros/Grecia.js"></script>
+<script src="Livros/Viking.js"></script>
 <script src="Livros/Siberia.js"></script>
 <script src="Livros/Celtas.js"></script>
 <script src="Livros/Hawaii.js"></script>
@@ -39,8 +71,6 @@
 <script src="Livros/Quimica.js"></script>
 <script src="Livros/Bomba_Nuclear.js"></script>
 
-
 <script src="script.js"></script>
-
 </body>
 </html>

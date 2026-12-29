@@ -4,11 +4,6 @@ livros.push({
     titulo: "Civilização Mesopotânica",
     capa: "capas/Mesopotamica/Mesopotamica.jpg",
     conteudo: `
-      <img src="capas/Mesopotamica/Mesopotamica.jpg" alt="Templo budista" class="img-esquerda">
-    
-      <h1>🌍 CIVILIZAÇÃO MESOPOTÂMICA</h1>
-
-      <!-- ================= CAPÍTULO 01 ================= -->
 
       <h2>CAPÍTULO 01 — ORIGEM E CONTEXTO GEOGRÁFICO</h2>
 

@@ -4,8 +4,7 @@ livros.push({
     titulo: "Cultura Grega",
     capa: "capas/Grecia/Grecia.jpg",
     conteudo: `
-      <img src="capas/Grecia/Grecia.jpg" alt="Templo budista" class="img-esquerda">
-    
+
       <h1>🇬🇷 Cultura Grega — Estudo Completo</h1>
 
         <h2>Capítulo 01 – Origem da Civilização Grega</h2>

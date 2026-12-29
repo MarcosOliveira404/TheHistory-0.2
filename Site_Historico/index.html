@@ -3,22 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Biblioteca Histórica</title>
+  <title>Biblioteca do Conhecimento</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-  <h1>📚 Biblioteca Histórica</h1>
-  <input type="text" id="search" placeholder="Pesquisar livro...">
+<header class="topo">
+  <div class="topo-conteudo">
+    <h1>📚 Biblioteca do Conhecimento</h1>
+    <p class="subtitulo">Acervo organizado por temas, áreas de estudo e períodos históricos</p>
+    <div class="barra-busca">
+      <input type="text" id="search" placeholder="Pesquisar por título ou tema...">
+    </div>
+    <div class="seletor-tema" role="group" aria-label="Tema de leitura">
+      <button type="button" class="leitor-btn" data-set-tema="branco" title="Tema branco">Branco</button>
+      <button type="button" class="leitor-btn" data-set-tema="sepia" title="Amarelo (papel antigo)">Papel</button>
+      <button type="button" class="leitor-btn" data-set-tema="preto" title="Tema preto">Preto</button>
+    </div>
+  </div>
 </header>
 
-<main id="biblioteca" class="grid"></main>
+<nav class="filtros" id="filtros"></nav>
+
+<main id="biblioteca" class="biblioteca-container"></main>
 
 <script src="Livros/Livros.js"></script>
 <script src="Livros/Budismo.js"></script>
 <script src="Livros/Mesopotanica.js"></script>
-<Script src="Livros/Grecia.js"></Script>
+<script src="Livros/Grecia.js"></script>
 <script src="Livros/Viking.js"></script>
 <script src="Livros/Siberia.js"></script>
 <script src="Livros/Celtas.js"></script>
@@ -31,8 +43,6 @@
 <script src="Livros/Fisica.js"></script>
 <script src="Livros/Quimica.js"></script>
 <script src="Livros/Bomba_Nuclear.js"></script>
-
-
 
 <script src="script.js"></script>
 </body>
