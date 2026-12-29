@@ -1,9 +1,13 @@
+// ==========================================================================
+// LIVRO 17 — QUÍMICA (DALTON, THOMSON E RUTHERFORD; SEM BOHR)
+// ==========================================================================
 livros.push({
   id: 17,
   titulo: "Quimica",
   capa: "capas/Quimica/Quimica.jpeg",
   conteudo: `
     <div class="quimica-style">
+      <!-- ==================== CAPÍTULO 01: MODELOS ATÔMICOS ==================== -->
       <h2>CAPÍTULO 01 — MODELOS ATÔMICOS</h2>
 
       <h3>Introdução</h3>
@@ -15,27 +19,46 @@ livros.push({
       </p>
 
       <h3>Modelo Atômico de Dalton</h3>
+      <figure class="figura-livro figura-esquerda">
+        <img src="capas/Quimica/Dalton.jpeg" alt="Modelo atômico de Dalton">
+        <figcaption>Dalton</figcaption>
+      </figure>
       <p>
       John Dalton propôs que o átomo era uma esfera maciça, indivisível e indestrutível.
       Segundo sua teoria, átomos de um mesmo elemento possuem as mesmas características,
       enquanto átomos de elementos diferentes possuem massas diferentes.
       </p>
+      <div class="clear"></div>
 
       <h3>Modelo Atômico de Thomson</h3>
+      <figure class="figura-livro figura-direita">
+        <img src="capas/Quimica/Thomson.jpeg" alt="Modelo atômico de Thomson">
+        <figcaption>Thomson</figcaption>
+      </figure>
       <p>
       Após descobrir o elétron, Thomson concluiu que o átomo possuía estrutura interna.
       Seu modelo descrevia uma esfera de carga positiva contendo elétrons distribuídos
       em seu interior, conhecido como modelo do pudim de passas.
       </p>
+      <div class="clear"></div>
 
       <h3>Modelo Atômico de Rutherford</h3>
+      <figure class="figura-livro figura-esquerda">
+        <img src="capas/Quimica/Rutherford.jpeg" alt="Modelo atômico de Rutherford">
+        <figcaption>Rutherford</figcaption>
+      </figure>
       <p>
       Com o experimento da lâmina de ouro, Rutherford demonstrou que o átomo possui um
       pequeno núcleo positivo, concentrando praticamente toda sua massa, enquanto a maior
       parte do volume do átomo é formada por espaço vazio.
       </p>
+      <div class="clear"></div>
 
       <h3>Modelo Atômico de Bohr</h3>
+      <figure class="figura-livro figura-direita">
+        <img src="capas/Quimica/Bohr.jpeg" alt="Modelo atômico de Rutherford">
+        <figcaption>Bohr</figcaption>
+      </figure>
       <p>
       Bohr propôs que os elétrons ocupam níveis de energia definidos ao redor do núcleo.
       Eles podem absorver energia para mudar de nível e liberá-la na forma de luz ao
@@ -58,6 +81,7 @@ livros.push({
 
       <hr>
 
+      <!-- ==================== CAPÍTULO 02: LIGAÇÕES QUÍMICAS ==================== -->
       <h2>CAPÍTULO 02 — LIGAÇÕES QUÍMICAS</h2>
 
       <h3>Introdução</h3>
@@ -74,9 +98,9 @@ livros.push({
       <span class="formula">Na</span> transfere um elétron para
       <span class="formula">Cl</span>.
       </p>
-      <span class="reacao">
+      <div class="reacao">
       Na + Cl → Na<sup>+</sup> + Cl<sup>-</sup>
-      </span>
+      </div>
       <p>
       O composto formado é o
       <span class="formula">NaCl</span>.
@@ -102,40 +126,47 @@ livros.push({
       <h3>Comparação</h3>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Ligação</th>
-            <th>Entre</th>
-            <th>Elétrons</th>
-            <th>Exemplo</th>
-          </tr>
-          <tr>
-            <td>Iônica</td>
-            <td>Metal + Ametal</td>
-            <td>Transferência</td>
-            <td><span class="formula">NaCl</span></td>
-          </tr>
-          <tr>
-            <td>Covalente</td>
-            <td>Ametal + Ametal</td>
-            <td>Compartilhamento</td>
-            <td><span class="formula">H<sub>2</sub>O</span></td>
-          </tr>
-          <tr>
-            <td>Metálica</td>
-            <td>Metal + Metal</td>
-            <td>Livres</td>
-            <td>Fe, Cu, Al</td>
-          </tr>
+          <thead>
+            <tr>
+              <th>Ligação</th>
+              <th>Entre</th>
+              <th>Elétrons</th>
+              <th>Exemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Iônica</td>
+              <td>Metal + Ametal</td>
+              <td>Transferência</td>
+              <td><span class="formula">NaCl</span></td>
+            </tr>
+            <tr>
+              <td>Covalente</td>
+              <td>Ametal + Ametal</td>
+              <td>Compartilhamento</td>
+              <td><span class="formula">H<sub>2</sub>O</span></td>
+            </tr>
+            <tr>
+              <td>Metálica</td>
+              <td>Metal + Metal</td>
+              <td>Livres</td>
+              <td>Fe, Cu, Al</td>
+            </tr>
+          </tbody>
         </table>
       </div>
 
       <h3>Resumo</h3>
-      <p>- Ligação iônica: transferência de elétrons.</p>
-      <p>- Ligação covalente: compartilhamento de elétrons.</p>
-      <p>- Ligação metálica: elétrons livres (mar de elétrons).</p>
+      <ul>
+        <li>Ligação iônica: transferência de elétrons.</li>
+        <li>Ligação covalente: compartilhamento de elétrons.</li>
+        <li>Ligação metálica: elétrons livres (mar de elétrons).</li>
+      </ul>
 
       <hr>
 
+      <!-- ==================== CAPÍTULO 03: GRUPOS FUNCIONAIS ==================== -->
       <h2>CAPÍTULO 03 — GRUPOS FUNCIONAIS</h2>
 
       <p>
@@ -151,7 +182,7 @@ livros.push({
       São a principal matéria-prima dos combustíveis fósseis.
       </p>
       <div class="exemplo">
-        <b>Exemplo</b><br><br>
+        <b>Exemplo</b><br>
         Fórmula molecular: <span class="formula">CH<sub>4</sub></span><br>
         Fórmula condensada: <span class="formula">CH<sub>4</sub></span>
       </div>
@@ -162,7 +193,7 @@ livros.push({
       Os álcoois possuem uma hidroxila ligada a um carbono saturado.
       </p>
       <div class="exemplo">
-        <b>Etanol</b><br><br>
+        <b>Etanol</b><br>
         Fórmula molecular: <span class="formula">C<sub>2</sub>H<sub>6</sub>O</span><br>
         Condensada: <span class="formula">CH<sub>3</sub>CH<sub>2</sub>OH</span>
       </div>
@@ -205,13 +236,13 @@ livros.push({
       <p>Mostra apenas a quantidade de átomos presentes na molécula.</p>
 
       <h4>Fórmula Estrutural</h4>
-      <div class="estrutura">
+      <pre class="estrutura">
 H   H
 |   |
 H-C-C-O-H
 |   |
 H   H
-      </div>
+      </pre>
       <p>Representa todas as ligações químicas.</p>
 
       <h4>Fórmula Condensada</h4>
@@ -222,10 +253,10 @@ H   H
       <p>Agrupa os átomos sem desenhar todas as ligações.</p>
 
       <h4>Fórmula Simplificada</h4>
-      <div class="estrutura">
+      <pre class="estrutura">
  /\\
 /  \\
-      </div>
+      </pre>
       <p>Cada vértice representa um átomo de carbono.</p>
 
       <h4>Fórmula Espacial</h4>
@@ -233,37 +264,41 @@ H   H
       Representa a molécula em três dimensões utilizando linhas, cunhas cheias e cunhas tracejadas.
       </p>
       <div class="obs">
-        <b>Importante</b><br>
-        A fórmula espacial é muito utilizada para compreender a geometria molecular e a estereoquímica.
+        <b>Importante</b>
+        <p>A fórmula espacial é muito utilizada para compreender a geometria molecular e a estereoquímica.</p>
       </div>
 
       <h3>Comparação</h3>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Representação</th>
-            <th>O que mostra</th>
-          </tr>
-          <tr>
-            <td>Molecular</td>
-            <td>Quantidade de átomos.</td>
-          </tr>
-          <tr>
-            <td>Estrutural</td>
-            <td>Todas as ligações.</td>
-          </tr>
-          <tr>
-            <td>Condensada</td>
-            <td>Ligações resumidas.</td>
-          </tr>
-          <tr>
-            <td>Simplificada</td>
-            <td>Cadeia carbônica.</td>
-          </tr>
-          <tr>
-            <td>Espacial</td>
-            <td>Geometria tridimensional.</td>
-          </tr>
+          <thead>
+            <tr>
+              <th>Representação</th>
+              <th>O que mostra</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Molecular</td>
+              <td>Quantidade de átomos.</td>
+            </tr>
+            <tr>
+              <td>Estrutural</td>
+              <td>Todas as ligações.</td>
+            </tr>
+            <tr>
+              <td>Condensada</td>
+              <td>Ligações resumidas.</td>
+            </tr>
+            <tr>
+              <td>Simplificada</td>
+              <td>Cadeia carbônica.</td>
+            </tr>
+            <tr>
+              <td>Espacial</td>
+              <td>Geometria tridimensional.</td>
+            </tr>
+          </tbody>
         </table>
       </div>
 
@@ -280,6 +315,7 @@ H   H
 
       <hr>
 
+      <!-- ==================== CAPÍTULO 04: NOMENCLATURA ORGÂNICA ==================== -->
       <h2>CAPÍTULO 04 — NOMENCLATURA DAS FÓRMULAS ORGÂNICAS</h2>
 
       <p>
@@ -294,22 +330,26 @@ H   H
       <p class="estrutura">Prefixo + Infixo + Sufixo</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Parte</th>
-            <th>Indica</th>
-          </tr>
-          <tr>
-            <td>Prefixo</td>
-            <td>Quantidade de carbonos da cadeia principal.</td>
-          </tr>
-          <tr>
-            <td>Infixo</td>
-            <td>Tipo de ligação entre os carbonos.</td>
-          </tr>
-          <tr>
-            <td>Sufixo</td>
-            <td>Grupo funcional presente na molécula.</td>
-          </tr>
+          <thead>
+            <tr>
+              <th>Parte</th>
+              <th>Indica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Prefixo</td>
+              <td>Quantidade de carbonos da cadeia principal.</td>
+            </tr>
+            <tr>
+              <td>Infixo</td>
+              <td>Tipo de ligação entre os carbonos.</td>
+            </tr>
+            <tr>
+              <td>Sufixo</td>
+              <td>Grupo funcional presente na molécula.</td>
+            </tr>
+          </tbody>
         </table>
       </div>
 
@@ -317,21 +357,25 @@ H   H
       <p>O prefixo informa quantos átomos de carbono existem na cadeia principal.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Carbonos</th>
-            <th>Prefixo</th>
-            <th>Exemplo</th>
-          </tr>
-          <tr><td>1</td><td>Met</td><td>Metano</td></tr>
-          <tr><td>2</td><td>Et</td><td>Etano</td></tr>
-          <tr><td>3</td><td>Prop</td><td>Propano</td></tr>
-          <tr><td>4</td><td>But</td><td>Butano</td></tr>
-          <tr><td>5</td><td>Pent</td><td>Pentano</td></tr>
-          <tr><td>6</td><td>Hex</td><td>Hexano</td></tr>
-          <tr><td>7</td><td>Hept</td><td>Heptano</td></tr>
-          <tr><td>8</td><td>Oct</td><td>Octano</td></tr>
-          <tr><td>9</td><td>Non</td><td>Nonano</td></tr>
-          <tr><td>10</td><td>Dec</td><td>Decano</td></tr>
+          <thead>
+            <tr>
+              <th>Carbonos</th>
+              <th>Prefixo</th>
+              <th>Exemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Met</td><td>Metano</td></tr>
+            <tr><td>2</td><td>Et</td><td>Etano</td></tr>
+            <tr><td>3</td><td>Prop</td><td>Propano</td></tr>
+            <tr><td>4</td><td>But</td><td>Butano</td></tr>
+            <tr><td>5</td><td>Pent</td><td>Pentano</td></tr>
+            <tr><td>6</td><td>Hex</td><td>Hexano</td></tr>
+            <tr><td>7</td><td>Hept</td><td>Heptano</td></tr>
+            <tr><td>8</td><td>Oct</td><td>Octano</td></tr>
+            <tr><td>9</td><td>Non</td><td>Nonano</td></tr>
+            <tr><td>10</td><td>Dec</td><td>Decano</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -339,14 +383,18 @@ H   H
       <p>O infixo indica o tipo de ligação existente entre os carbonos da cadeia.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Ligação</th>
-            <th>Infixo</th>
-            <th>Exemplo</th>
-          </tr>
-          <tr><td>Apenas simples</td><td>an</td><td>Etano</td></tr>
-          <tr><td>Uma dupla</td><td>en</td><td>Eteno</td></tr>
-          <tr><td>Uma tripla</td><td>in</td><td>Etino</td></tr>
+          <thead>
+            <tr>
+              <th>Ligação</th>
+              <th>Infixo</th>
+              <th>Exemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Apenas simples</td><td>an</td><td>Etano</td></tr>
+            <tr><td>Uma dupla</td><td>en</td><td>Eteno</td></tr>
+            <tr><td>Uma tripla</td><td>in</td><td>Etino</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -354,43 +402,53 @@ H   H
       <p>O sufixo identifica o grupo funcional presente no composto.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Grupo Funcional</th>
-            <th>Sufixo</th>
-            <th>Exemplo</th>
-          </tr>
-          <tr><td>Hidrocarboneto</td><td>o</td><td>Metano</td></tr>
-          <tr><td>Álcool</td><td>ol</td><td>Etanol</td></tr>
-          <tr><td>Aldeído</td><td>al</td><td>Etanal</td></tr>
-          <tr><td>Cetona</td><td>ona</td><td>Propanona</td></tr>
-          <tr><td>Ácido Carboxílico</td><td>oico</td><td>Ácido etanoico</td></tr>
+          <thead>
+            <tr>
+              <th>Grupo Funcional</th>
+              <th>Sufixo</th>
+              <th>Exemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Hidrocarboneto</td><td>o</td><td>Metano</td></tr>
+            <tr><td>Álcool</td><td>ol</td><td>Etanol</td></tr>
+            <tr><td>Aldeído</td><td>al</td><td>Etanal</td></tr>
+            <tr><td>Cetona</td><td>ona</td><td>Propanona</td></tr>
+            <tr><td>Ácido Carboxílico</td><td>oico</td><td>Ácido etanoico</td></tr>
+          </tbody>
         </table>
       </div>
 
       <h3>Como Nomear um Composto</h3>
       <p>Para descobrir o nome de uma substância orgânica, siga três etapas:</p>
-      <p>1. Conte a quantidade de carbonos da cadeia principal.</p>
-      <p>2. Verifique se há ligações simples, duplas ou triplas.</p>
-      <p>3. Identifique o grupo funcional da molécula.</p>
+      <ol>
+        <li>Conte a quantidade de carbonos da cadeia principal.</li>
+        <li>Verifique se há ligações simples, duplas ou triplas.</li>
+        <li>Identifique o grupo funcional da molécula.</li>
+      </ol>
       <p>A união dessas três informações forma o nome oficial do composto.</p>
 
       <h3>Exemplos</h3>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Fórmula</th>
-            <th>Nome</th>
-            <th>Justificativa</th>
-          </tr>
-          <tr><td><span class="formula">CH<sub>4</sub></span></td><td>Metano</td><td>1 carbono, ligação simples, hidrocarboneto.</td></tr>
-          <tr><td><span class="formula">C<sub>2</sub>H<sub>6</sub></span></td><td>Etano</td><td>2 carbonos, ligação simples.</td></tr>
-          <tr><td><span class="formula">C<sub>2</sub>H<sub>4</sub></span></td><td>Eteno</td><td>2 carbonos, ligação dupla.</td></tr>
-          <tr><td><span class="formula">C<sub>2</sub>H<sub>2</sub></span></td><td>Etino</td><td>2 carbonos, ligação tripla.</td></tr>
-          <tr><td><span class="formula">CH<sub>3</sub>OH</span></td><td>Metanol</td><td>Álcool com 1 carbono.</td></tr>
-          <tr><td><span class="formula">CH<sub>3</sub>CH<sub>2</sub>OH</span></td><td>Etanol</td><td>Álcool com 2 carbonos.</td></tr>
-          <tr><td><span class="formula">CH<sub>3</sub>CHO</span></td><td>Etanal</td><td>Aldeído.</td></tr>
-          <tr><td><span class="formula">CH<sub>3</sub>COCH<sub>3</sub></span></td><td>Propanona</td><td>Cetona.</td></tr>
-          <tr><td><span class="formula">CH<sub>3</sub>COOH</span></td><td>Ácido etanoico</td><td>Ácido carboxílico.</td></tr>
+          <thead>
+            <tr>
+              <th>Fórmula</th>
+              <th>Nome</th>
+              <th>Justificativa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="formula">CH<sub>4</sub></span></td><td>Metano</td><td>1 carbono, ligação simples, hidrocarboneto.</td></tr>
+            <tr><td><span class="formula">C<sub>2</sub>H<sub>6</sub></span></td><td>Etano</td><td>2 carbonos, ligação simples.</td></tr>
+            <tr><td><span class="formula">C<sub>2</sub>H<sub>4</sub></span></td><td>Eteno</td><td>2 carbonos, ligação dupla.</td></tr>
+            <tr><td><span class="formula">C<sub>2</sub>H<sub>2</sub></span></td><td>Etino</td><td>2 carbonos, ligação tripla.</td></tr>
+            <tr><td><span class="formula">CH<sub>3</sub>OH</span></td><td>Metanol</td><td>Álcool com 1 carbono.</td></tr>
+            <tr><td><span class="formula">CH<sub>3</sub>CH<sub>2</sub>OH</span></td><td>Etanol</td><td>Álcool com 2 carbonos.</td></tr>
+            <tr><td><span class="formula">CH<sub>3</sub>CHO</span></td><td>Etanal</td><td>Aldeído.</td></tr>
+            <tr><td><span class="formula">CH<sub>3</sub>COCH<sub>3</sub></span></td><td>Propanona</td><td>Cetona.</td></tr>
+            <tr><td><span class="formula">CH<sub>3</sub>COOH</span></td><td>Ácido etanoico</td><td>Ácido carboxílico.</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -398,14 +456,18 @@ H   H
       <p>Alguns compostos possuem nomes populares amplamente utilizados no dia a dia.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Nome Oficial</th>
-            <th>Nome Popular</th>
-          </tr>
-          <tr><td>Metanal</td><td>Formaldeído</td></tr>
-          <tr><td>Propanona</td><td>Acetona</td></tr>
-          <tr><td>Etanol</td><td>Álcool etílico</td></tr>
-          <tr><td>Ácido etanoico</td><td>Ácido acético</td></tr>
+          <thead>
+            <tr>
+              <th>Nome Oficial</th>
+              <th>Nome Popular</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Metanal</td><td>Formaldeído</td></tr>
+            <tr><td>Propanona</td><td>Acetona</td></tr>
+            <tr><td>Etanol</td><td>Álcool etílico</td></tr>
+            <tr><td>Ácido etanoico</td><td>Ácido acético</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -416,6 +478,7 @@ H   H
 
       <hr>
 
+      <!-- ==================== CAPÍTULO 05: FUNÇÕES INORGÂNICAS ==================== -->
       <h2>CAPÍTULO 05 — FUNÇÕES INORGÂNICAS</h2>
 
       <p>
@@ -424,14 +487,18 @@ H   H
       <p>Segundo a teoria de Arrhenius, as funções inorgânicas são divididas em quatro grandes grupos:</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Função</th>
-            <th>Característica Principal</th>
-          </tr>
-          <tr><td>Ácidos</td><td>Liberam íons H<sup>+</sup> em solução aquosa.</td></tr>
-          <tr><td>Bases</td><td>Liberam íons OH<sup>-</sup> em solução aquosa.</td></tr>
-          <tr><td>Sais</td><td>São formados pela reação entre um ácido e uma base.</td></tr>
-          <tr><td>Óxidos</td><td>São compostos binários formados por oxigênio e outro elemento.</td></tr>
+          <thead>
+            <tr>
+              <th>Função</th>
+              <th>Característica Principal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Ácidos</td><td>Liberam íons H<sup>+</sup> em solução aquosa.</td></tr>
+            <tr><td>Bases</td><td>Liberam íons OH<sup>-</sup> em solução aquosa.</td></tr>
+            <tr><td>Sais</td><td>São formados pela reação entre um ácido e uma base.</td></tr>
+            <tr><td>Óxidos</td><td>São compostos binários formados por oxigênio e outro elemento.</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -461,21 +528,25 @@ H   H
       <p>Os ácidos podem ser classificados conforme a presença ou ausência de oxigênio em sua composição.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Tipo</th>
-            <th>Descrição</th>
-            <th>Exemplos</th>
-          </tr>
-          <tr>
-            <td>Hidrácidos</td>
-            <td>Não possuem oxigênio.</td>
-            <td><span class="formula">HCl</span>, <span class="formula">HF</span>, <span class="formula">HBr</span></td>
-          </tr>
-          <tr>
-            <td>Oxiácidos</td>
-            <td>Possuem oxigênio.</td>
-            <td><span class="formula">H<sub>2</sub>SO<sub>4</sub></span>, <span class="formula">HNO<sub>3</sub></span>, <span class="formula">H<sub>3</sub>PO<sub>4</sub></span></td>
-          </tr>
+          <thead>
+            <tr>
+              <th>Tipo</th>
+              <th>Descrição</th>
+              <th>Exemplos</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hidrácidos</td>
+              <td>Não possuem oxigênio.</td>
+              <td><span class="formula">HCl</span>, <span class="formula">HF</span>, <span class="formula">HBr</span></td>
+            </tr>
+            <tr>
+              <td>Oxiácidos</td>
+              <td>Possuem oxigênio.</td>
+              <td><span class="formula">H<sub>2</sub>SO<sub>4</sub></span>, <span class="formula">HNO<sub>3</sub></span>, <span class="formula">H<sub>3</sub>PO<sub>4</sub></span></td>
+            </tr>
+          </tbody>
         </table>
       </div>
 
@@ -485,29 +556,37 @@ H   H
       </p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Classificação</th>
-            <th>Característica</th>
-          </tr>
-          <tr><td>Ácidos fortes</td><td>Ionizam quase totalmente em água.</td></tr>
-          <tr><td>Ácidos moderados</td><td>Ionizam parcialmente.</td></tr>
-          <tr><td>Ácidos fracos</td><td>Ionizam apenas uma pequena parte das moléculas.</td></tr>
+          <thead>
+            <tr>
+              <th>Classificação</th>
+              <th>Característica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Ácidos fortes</td><td>Ionizam quase totalmente em água.</td></tr>
+            <tr><td>Ácidos moderados</td><td>Ionizam parcialmente.</td></tr>
+            <tr><td>Ácidos fracos</td><td>Ionizam apenas uma pequena parte das moléculas.</td></tr>
+          </tbody>
         </table>
       </div>
 
       <h3>Principais Ácidos Fortes</h3>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Fórmula</th>
-            <th>Nome</th>
-          </tr>
-          <tr><td><span class="formula">HCl</span></td><td>Ácido clorídrico</td></tr>
-          <tr><td><span class="formula">HBr</span></td><td>Ácido bromídrico</td></tr>
-          <tr><td><span class="formula">HI</span></td><td>Ácido iodídrico</td></tr>
-          <tr><td><span class="formula">HNO<sub>3</sub></span></td><td>Ácido nítrico</td></tr>
-          <tr><td><span class="formula">HClO<sub>4</sub></span></td><td>Ácido perclórico</td></tr>
-          <tr><td><span class="formula">H<sub>2</sub>SO<sub>4</sub></span></td><td>Ácido sulfúrico</td></tr>
+          <thead>
+            <tr>
+              <th>Fórmula</th>
+              <th>Nome</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="formula">HCl</span></td><td>Ácido clorídrico</td></tr>
+            <tr><td><span class="formula">HBr</span></td><td>Ácido bromídrico</td></tr>
+            <tr><td><span class="formula">HI</span></td><td>Ácido iodídrico</td></tr>
+            <tr><td><span class="formula">HNO<sub>3</sub></span></td><td>Ácido nítrico</td></tr>
+            <tr><td><span class="formula">HClO<sub>4</sub></span></td><td>Ácido perclórico</td></tr>
+            <tr><td><span class="formula">H<sub>2</sub>SO<sub>4</sub></span></td><td>Ácido sulfúrico</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -523,13 +602,17 @@ H   H
       <p>O grau de ionização indica a porcentagem de moléculas que realmente sofreram ionização em solução aquosa.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Grau de Ionização</th>
-            <th>Classificação</th>
-          </tr>
-          <tr><td>Maior que 50%</td><td>Ácido forte</td></tr>
-          <tr><td>Entre 5% e 50%</td><td>Ácido moderado</td></tr>
-          <tr><td>Menor que 5%</td><td>Ácido fraco</td></tr>
+          <thead>
+            <tr>
+              <th>Grau de Ionização</th>
+              <th>Classificação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Maior que 50%</td><td>Ácido forte</td></tr>
+            <tr><td>Entre 5% e 50%</td><td>Ácido moderado</td></tr>
+            <tr><td>Menor que 5%</td><td>Ácido fraco</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -541,15 +624,19 @@ H   H
       <p class="estrutura">Ácido + nome do elemento + ídrico</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Fórmula</th>
-            <th>Nome</th>
-          </tr>
-          <tr><td><span class="formula">HF</span></td><td>Ácido fluorídrico</td></tr>
-          <tr><td><span class="formula">HCl</span></td><td>Ácido clorídrico</td></tr>
-          <tr><td><span class="formula">HBr</span></td><td>Ácido bromídrico</td></tr>
-          <tr><td><span class="formula">HI</span></td><td>Ácido iodídrico</td></tr>
-          <tr><td><span class="formula">H<sub>2</sub>S</span></td><td>Ácido sulfídrico</td></tr>
+          <thead>
+            <tr>
+              <th>Fórmula</th>
+              <th>Nome</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="formula">HF</span></td><td>Ácido fluorídrico</td></tr>
+            <tr><td><span class="formula">HCl</span></td><td>Ácido clorídrico</td></tr>
+            <tr><td><span class="formula">HBr</span></td><td>Ácido bromídrico</td></tr>
+            <tr><td><span class="formula">HI</span></td><td>Ácido iodídrico</td></tr>
+            <tr><td><span class="formula">H<sub>2</sub>S</span></td><td>Ácido sulfídrico</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -557,28 +644,36 @@ H   H
       <p>Os oxiácidos recebem nomes conforme o número de oxidação do elemento central.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Terminação</th>
-            <th>Exemplo</th>
-          </tr>
-          <tr><td>-ico</td><td>Ácido sulfúrico</td></tr>
-          <tr><td>-oso</td><td>Ácido sulfuroso</td></tr>
+          <thead>
+            <tr>
+              <th>Terminação</th>
+              <th>Exemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>-ico</td><td>Ácido sulfúrico</td></tr>
+            <tr><td>-oso</td><td>Ácido sulfuroso</td></tr>
+          </tbody>
         </table>
       </div>
 
       <h4>Principais Oxiácidos</h4>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Fórmula</th>
-            <th>Nome</th>
-          </tr>
-          <tr><td><span class="formula">H<sub>2</sub>SO<sub>4</sub></span></td><td>Ácido sulfúrico</td></tr>
-          <tr><td><span class="formula">H<sub>2</sub>SO<sub>3</sub></span></td><td>Ácido sulfuroso</td></tr>
-          <tr><td><span class="formula">HNO<sub>3</sub></span></td><td>Ácido nítrico</td></tr>
-          <tr><td><span class="formula">HNO<sub>2</sub></span></td><td>Ácido nitroso</td></tr>
-          <tr><td><span class="formula">H<sub>3</sub>PO<sub>4</sub></span></td><td>Ácido fosfórico</td></tr>
-          <tr><td><span class="formula">H<sub>2</sub>CO<sub>3</sub></span></td><td>Ácido carbônico</td></tr>
+          <thead>
+            <tr>
+              <th>Fórmula</th>
+              <th>Nome</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="formula">H<sub>2</sub>SO<sub>4</sub></span></td><td>Ácido sulfúrico</td></tr>
+            <tr><td><span class="formula">H<sub>2</sub>SO<sub>3</sub></span></td><td>Ácido sulfuroso</td></tr>
+            <tr><td><span class="formula">HNO<sub>3</sub></span></td><td>Ácido nítrico</td></tr>
+            <tr><td><span class="formula">HNO<sub>2</sub></span></td><td>Ácido nitroso</td></tr>
+            <tr><td><span class="formula">H<sub>3</sub>PO<sub>4</sub></span></td><td>Ácido fosfórico</td></tr>
+            <tr><td><span class="formula">H<sub>2</sub>CO<sub>3</sub></span></td><td>Ácido carbônico</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -595,6 +690,7 @@ H   H
 
       <hr>
 
+      <!-- ==================== CAPÍTULO 06: TERMOQUÍMICA ==================== -->
       <h2>CAPÍTULO 06 — TERMOQUÍMICA, COMBUSTÃO E TRANSIÇÕES ELETRÔNICAS</h2>
 
       <p>
@@ -619,13 +715,17 @@ H   H
       </p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Tipo de reação</th>
-            <th>Troca de energia</th>
-            <th>ΔH</th>
-          </tr>
-          <tr><td>Exotérmica</td><td>Libera calor.</td><td>Negativo (ΔH &lt; 0)</td></tr>
-          <tr><td>Endotérmica</td><td>Absorve calor.</td><td>Positivo (ΔH &gt; 0)</td></tr>
+          <thead>
+            <tr>
+              <th>Tipo de reação</th>
+              <th>Troca de energia</th>
+              <th>ΔH</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Exotérmica</td><td>Libera calor.</td><td>Negativo (ΔH &lt; 0)</td></tr>
+            <tr><td>Endotérmica</td><td>Absorve calor.</td><td>Positivo (ΔH &gt; 0)</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -633,12 +733,16 @@ H   H
       <p>Para facilitar o estudo da energia, divide-se o universo em duas partes.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Termo</th>
-            <th>Definição</th>
-          </tr>
-          <tr><td>Sistema</td><td>Parte que está sendo estudada.</td></tr>
-          <tr><td>Vizinhança</td><td>Tudo que está ao redor do sistema.</td></tr>
+          <thead>
+            <tr>
+              <th>Termo</th>
+              <th>Definição</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Sistema</td><td>Parte que está sendo estudada.</td></tr>
+            <tr><td>Vizinhança</td><td>Tudo que está ao redor do sistema.</td></tr>
+          </tbody>
         </table>
       </div>
       <div class="exemplo">
@@ -659,14 +763,18 @@ H   H
       </p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Exemplo</th>
-            <th>Aplicação</th>
-          </tr>
-          <tr><td>Combustão da gasolina</td><td>Movimento dos veículos.</td></tr>
-          <tr><td>Queima da madeira</td><td>Aquecimento.</td></tr>
-          <tr><td>Respiração celular</td><td>Produção de energia no organismo.</td></tr>
-          <tr><td>Explosões</td><td>Liberação rápida de energia.</td></tr>
+          <thead>
+            <tr>
+              <th>Exemplo</th>
+              <th>Aplicação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Combustão da gasolina</td><td>Movimento dos veículos.</td></tr>
+            <tr><td>Queima da madeira</td><td>Aquecimento.</td></tr>
+            <tr><td>Respiração celular</td><td>Produção de energia no organismo.</td></tr>
+            <tr><td>Explosões</td><td>Liberação rápida de energia.</td></tr>
+          </tbody>
         </table>
       </div>
       <div class="obs">
@@ -683,14 +791,18 @@ H   H
       </p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Exemplo</th>
-            <th>Aplicação</th>
-          </tr>
-          <tr><td>Fotossíntese</td><td>Produção de glicose pelas plantas.</td></tr>
-          <tr><td>Derretimento do gelo</td><td>Mudança de estado físico.</td></tr>
-          <tr><td>Evaporação da água</td><td>Ciclo da água.</td></tr>
-          <tr><td>Decomposição do calcário</td><td>Produção de cimento.</td></tr>
+          <thead>
+            <tr>
+              <th>Exemplo</th>
+              <th>Aplicação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Fotossíntese</td><td>Produção de glicose pelas plantas.</td></tr>
+            <tr><td>Derretimento do gelo</td><td>Mudança de estado físico.</td></tr>
+            <tr><td>Evaporação da água</td><td>Ciclo da água.</td></tr>
+            <tr><td>Decomposição do calcário</td><td>Produção de cimento.</td></tr>
+          </tbody>
         </table>
       </div>
       <div class="obs">
@@ -704,13 +816,17 @@ H   H
       <p>Essa variação recebe o nome de <strong>variação de entalpia</strong> e é representada pelo símbolo ΔH.</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Símbolo</th>
-            <th>Significado</th>
-          </tr>
-          <tr><td>H</td><td>Entalpia.</td></tr>
-          <tr><td>Δ</td><td>Variação.</td></tr>
-          <tr><td>ΔH</td><td>Variação da entalpia.</td></tr>
+          <thead>
+            <tr>
+              <th>Símbolo</th>
+              <th>Significado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>H</td><td>Entalpia.</td></tr>
+            <tr><td>Δ</td><td>Variação.</td></tr>
+            <tr><td>ΔH</td><td>Variação da entalpia.</td></tr>
+          </tbody>
         </table>
       </div>
 
@@ -719,13 +835,17 @@ H   H
       <p class="estrutura">ΔH = H(produtos) − H(reagentes)</p>
       <div class="tabela-scroll">
         <table>
-          <tr>
-            <th>Resultado</th>
-            <th>Tipo de reação</th>
-          </tr>
-          <tr><td>ΔH &lt; 0</td><td>Exotérmica.</td></tr>
-          <tr><td>ΔH &gt; 0</td><td>Endotérmica.</td></tr>
-          <tr><td>ΔH = 0</td><td>Não há variação de energia.</td></tr>
+          <thead>
+            <tr>
+              <th>Resultado</th>
+              <th>Tipo de reação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>ΔH &lt; 0</td><td>Exotérmica.</td></tr>
+            <tr><td>ΔH &gt; 0</td><td>Endotérmica.</td></tr>
+            <tr><td>ΔH = 0</td><td>Não há variação de energia.</td></tr>
+          </tbody>
         </table>
       </div>
       <div class="exemplo">
@@ -733,38 +853,22 @@ H   H
         <p>Uma reação apresenta:</p>
         <p>Produtos = 350 kJ</p>
         <p>Reagentes = 500 kJ</p>
-        <p>Aplicando a fórmula:</p>
-        <p class="estrutura">ΔH = 350 − 500</p>
-        <p class="estrutura">ΔH = −150 kJ</p>
-        <p>Como o resultado é negativo, conclui-se que a reação é exotérmica.</p>
+        <p class="estrutura">ΔH = 350 − 500 = −150 kJ</p>
+        <p>Como ΔH &lt; 0, a reação é exotérmica.</p>
       </div>
 
-      <h3>Entalpia de Formação</h3>
-      <p>A entalpia de formação corresponde à energia envolvida na formação de um mol de uma substância a partir de seus elementos em seus estados padrão.</p>
-      <p>Esses valores são tabelados e utilizados para calcular a variação de entalpia de diversas reações químicas.</p>
-      <div class="tabela-scroll">
-        <table>
-          <tr>
-            <th>Substância</th>
-            <th>Entalpia de Formação (kJ/mol)</th>
-          </tr>
-          <tr><td>H₂(g)</td><td>0</td></tr>
-          <tr><td>O₂(g)</td><td>0</td></tr>
-          <tr><td>CO₂(g)</td><td>-393,5</td></tr>
-          <tr><td>H₂O(l)</td><td>-285,8</td></tr>
-        </table>
-      </div>
+      <h3>Combustão e Transições Eletrônicas</h3>
+      <p>
+      Na combustão, um combustível reage com o comburente (geralmente o oxigênio), liberando calor e luz. Quando átomos são aquecidos, elétrons absorvem energia e saltam para níveis mais altos; ao retornarem, emitem fótons com comprimentos de onda característicos (base do teste de chama).
+      </p>
 
       <div class="resumo">
-        <h3>Resumo da Parte 1</h3>
+        <h3>Resumo do Capítulo</h3>
         <ul>
-          <li>A Termoquímica estuda a energia das reações químicas.</li>
-          <li>Reações exotérmicas liberam calor.</li>
-          <li>Reações endotérmicas absorvem calor.</li>
-          <li>A entalpia representa a energia de um sistema.</li>
-          <li>A variação de entalpia é calculada por ΔH = H(produtos) − H(reagentes).</li>
-          <li>ΔH negativo indica reação exotérmica.</li>
-          <li>ΔH positivo indica reação endotérmica.</li>
+          <li>Exotérmica: ΔH &lt; 0 (libera calor).</li>
+          <li>Endotérmica: ΔH &gt; 0 (absorve calor).</li>
+          <li>ΔH = H(produtos) − H(reagentes).</li>
+          <li>Transições eletrônicas explicam a emissão de luz no teste de chama.</li>
         </ul>
       </div>
     </div>

@@ -984,3 +984,78 @@ mark.busca-hit.atual {
     scroll-behavior: auto !important;
   }
 }
+
+
+
+
+
+
+
+
+
+/* Legendas de imagens internas do livro */
+#conteudoLivro .figura-livro {
+  margin: 22px 0;
+  text-align: center;
+}
+
+#conteudoLivro .figura-livro figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--texto-muted);
+}
+
+
+
+
+
+/* ==========================================================================
+   POSIÇÃO DAS FIGURAS (EM CIMA, ESQUERDA E DIREITA)
+   ========================================================================== */
+#conteudoLivro .figura-livro {
+  margin: 18px auto;
+  text-align: center;
+  max-width: 100%;
+}
+
+#conteudoLivro .figura-livro img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+#conteudoLivro .figura-livro figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--texto-muted);
+}
+
+/* Em cima do texto (padrão centralizado) */
+#conteudoLivro .figura-topo {
+  max-width: 360px;
+}
+
+/* Ao lado esquerdo / direito no desktop */
+#conteudoLivro .figura-esquerda,
+#conteudoLivro .figura-direita {
+  max-width: 320px;
+  margin: 16px auto;
+}
+
+@media (min-width: 700px) {
+  #conteudoLivro .figura-esquerda {
+    float: left;
+    width: min(260px, 40%);
+    margin: 6px 22px 14px 0;
+  }
+
+  #conteudoLivro .figura-direita {
+    float: right;
+    width: min(260px, 40%);
+    margin: 6px 0 14px 22px;
+  }
+}

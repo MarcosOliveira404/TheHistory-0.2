@@ -209,6 +209,8 @@ if (search) {
 function ativarTermos() {
   const termos = document.querySelectorAll(".termo");
   termos.forEach(termo => {
+    if (termo.dataset.termoAtivo === "1") return;
+    termo.dataset.termoAtivo = "1";
     termo.addEventListener("click", () => {
       if (!modal) return;
       modalTitulo.innerText = termo.dataset.titulo || "Definição";
@@ -228,6 +230,19 @@ if (modal) {
   modal.addEventListener("click", e => {
     if (e.target === modal) modal.style.display = "none";
   });
+}
+
+function carregarEstiloLivro(livro) {
+  const anterior = document.querySelector('link[data-livro-css="true"]');
+  if (anterior) anterior.remove();
+
+  if (!livro || !livro.estilo) return;
+
+  const link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = livro.estilo;
+  link.setAttribute("data-livro-css", "true");
+  document.head.appendChild(link);
 }
 
 // ---------- Leitor Avançado (Sumário, Busca Interna e Páginas) ----------
@@ -263,18 +278,33 @@ function iniciarLeitorLivro(livro) {
     const temp = document.createElement("div");
     temp.innerHTML = htmlOriginal;
 
+    // Desembrulha wrapper único (ex.: <div class="quimica-style">) para fatiar por <h2>
+    // e reaplica as classes em cada página sem perder o tema/estilo do livro.
+    let wrapperClasses = "";
+    let raiz = temp;
+
+    const filhosElemento = Array.from(temp.children);
+    if (
+      filhosElemento.length === 1 &&
+      filhosElemento[0].tagName === "DIV" &&
+      filhosElemento[0].querySelector("h2")
+    ) {
+      wrapperClasses = filhosElemento[0].className || "";
+      raiz = filhosElemento[0];
+    }
+
     const secoes = [];
     let atual = null;
 
     const temConteudoReal = (html) => {
       const box = document.createElement("div");
       box.innerHTML = html;
-      if (box.querySelector("img, table, ul, ol, video, iframe, svg")) return true;
+      if (box.querySelector("img, table, ul, ol, video, iframe, svg, pre")) return true;
       const textoLimpo = (box.textContent || "").replace(/[\s\u00A0]+/g, "");
       return textoLimpo.length > 0;
     };
 
-    Array.from(temp.childNodes).forEach(node => {
+    Array.from(raiz.childNodes).forEach(node => {
       if (node.nodeType === 8) return;
       if (node.nodeType === 1 && node.tagName === "HR") return;
 
@@ -305,7 +335,10 @@ function iniciarLeitorLivro(livro) {
 
     const paginasLimpa = secoes
       .map(sec => sec.join(""))
-      .filter(html => temConteudoReal(html));
+      .filter(html => temConteudoReal(html))
+      .map(html =>
+        wrapperClasses ? `<div class="${wrapperClasses}">${html}</div>` : html
+      );
 
     const resultado = [];
 
@@ -351,13 +384,19 @@ function iniciarLeitorLivro(livro) {
     const headings = Array.from(temp.querySelectorAll("h2"));
 
     headings.forEach((h2, idx) => {
+      const tituloCap = h2.textContent.trim();
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "sumario-item";
-      btn.textContent = h2.textContent.trim();
+      btn.textContent = tituloCap;
       btn.addEventListener("click", () => {
         if (modoPaginas) {
-          const alvoPagina = paginas.findIndex(p => p.includes(h2.outerHTML));
+          const alvoPagina = paginas.findIndex(p => {
+            const box = document.createElement("div");
+            box.innerHTML = p;
+            const h = box.querySelector("h2");
+            return h && h.textContent.trim() === tituloCap;
+          });
           if (alvoPagina !== -1) irParaPagina(alvoPagina);
         } else {
           const alvo = conteudoLivro.querySelectorAll("h2")[idx];
@@ -558,6 +597,15 @@ function iniciarLeitorLivro(livro) {
       if (btnModoLeitura) btnModoLeitura.textContent = "📖 Páginas";
       conteudoLivro.innerHTML = livro.conteudo;
       ativarTermos();
+
+      // Preserva o capítulo atual ao alternar de Páginas para Rolagem
+      const offsetCapa = livro.capa ? 1 : 0;
+      const idxCapitulo = Math.max(0, paginaAtual - offsetCapa);
+      const headings = conteudoLivro.querySelectorAll("h2");
+      if (paginaAtual > 0 && headings[idxCapitulo]) {
+        headings[idxCapitulo].scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
       const termo = buscaLivro ? buscaLivro.value.trim() : "";
       if (termo) {
         indexarBuscaGlobal(termo, false);
@@ -630,6 +678,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const livro = livros.find(l => l.id == idLivro);
     if (livro) {
       document.title = `${livro.titulo} — Biblioteca do Conhecimento`;
+      carregarEstiloLivro(livro);
       if (document.getElementById("sumarioLateral")) {
         iniciarLeitorLivro(livro);
       } else {
@@ -638,6 +687,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ativarTermos();
       }
     } else {
+      carregarEstiloLivro(null);
       conteudoLivro.innerHTML = "<h2>Livro não encontrado</h2>";
     }
   }

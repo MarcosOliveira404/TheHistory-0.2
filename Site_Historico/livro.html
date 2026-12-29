@@ -4,6 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Livro</title>
+  <script>
+    (function () {
+      var temas = ["branco", "sepia", "preto"];
+      var salvo = localStorage.getItem("kl_tema_leitura");
+      var tema = temas.indexOf(salvo) !== -1 ? salvo : "sepia";
+      document.documentElement.setAttribute("data-tema", tema);
+    })();
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
