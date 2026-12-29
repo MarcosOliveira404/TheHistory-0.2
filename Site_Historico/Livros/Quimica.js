@@ -16,7 +16,7 @@ livros.push({
       Todos os corpos são constituídos por partículas extremamente pequenas chamadas
       átomos. Ao longo da história, diferentes cientistas desenvolveram modelos para
       explicar sua estrutura, dando origem aos modelos atômicos.
-      </p>
+      </p>  
 
       <h3>Modelo Atômico de Dalton</h3>
       <figure class="figura-livro figura-esquerda">
