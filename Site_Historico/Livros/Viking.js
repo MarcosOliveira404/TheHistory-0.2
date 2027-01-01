@@ -1,243 +1,363 @@
-
 livros.push({
    id: 4,
     titulo: "Vikings: Origem e Contos",
     capa: "capas/Vikings/Vikings.jpg",
     conteudo: `
-      <img src="capas/Vikings/Vikings.jpg" alt="Templo budista" class="img-esquerda">
-    
-      <h1>Capítulo 1 — Os Vikings</h1>
 
-<h2>Origens e Contexto Geográfico</h2>
-<p>Os povos nórdicos, conhecidos como vikings, surgiram como protagonistas da história europeia entre os séculos VIII e XI d.C., período chamado de Era Viking. Viviam em sociedades rurais organizadas em clãs e pequenos reinos, sem um poder central unificado. Sua economia era baseada principalmente na agricultura de subsistência, criação de animais, pesca e comércio local. A expansão nórdica ocorreu por diversos fatores combinados: crescimento populacional, escassez de terras férteis, disputas internas entre chefes locais e avanços tecnológicos na construção naval, especialmente os navios longos, rápidos e capazes de navegar tanto em mar aberto quanto em rios rasos. Além disso, a fragilidade política de várias regiões da Europa e a concentração de riquezas em mosteiros e cidades costeiras facilitaram as primeiras incursões, que mais tarde se transformaram em rotas comerciais e projetos de colonização permanente.</p>
-
-<h2>Onde viveram</h2>
-<p>Os nórdicos habitavam originalmente a Escandinávia, região correspondente principalmente à Noruega, Suécia e Dinamarca. A Noruega possuía litoral recortado por fiordes, com vilas costeiras voltadas à pesca e navegação; a Suécia era marcada por vastas florestas e importantes rotas fluviais; e a Dinamarca tinha terras mais planas e férteis, favorecendo a agricultura e servindo como base para expedições ao oeste europeu. A partir dessas regiões, os vikings se expandiram para as Ilhas Britânicas, Irlanda, França (onde fundaram a Normandia), Islândia, Groenlândia, áreas do leste europeu e até a América do Norte, em uma região conhecida como Vinlândia. Também estabeleceram importantes rotas comerciais ligando o Mar Báltico ao Mar Negro e ao Mediterrâneo, conectando o norte da Europa ao Império Bizantino e ao mundo islâmico.</p>
-
-<h2>Ambiente e Geografia</h2>
-<p>A Escandinávia apresentava clima frio, com invernos longos e rigorosos e verões curtos, o que limitava fortemente a produção agrícola. As terras cultiváveis eram escassas, especialmente nas áreas montanhosas da Noruega, obrigando as populações a combinar agricultura com criação de animais, pesca, caça e coleta. A abundância de madeira favoreceu a construção de casas, ferramentas e, principalmente, navios, que se tornaram essenciais para o transporte, o comércio e a guerra. Esse ambiente moldou uma sociedade fortemente ligada ao mar, resistente às dificuldades naturais e altamente adaptada à exploração e à mobilidade, fatores que explicam a ampla expansão nórdica durante a Idade Média.</p>
-
-<hr>
-
-<h1>Capítulo 2 — Sociedade e Costumes</h1>
-
-<h2>Estrutura social</h2>
-<p>A sociedade nórdica era organizada de forma hierárquica, mas relativamente flexível em comparação a outras sociedades medievais. No topo estavam os reis e jarls (chefes locais e nobres), responsáveis por liderar territórios, organizar guerras, administrar justiça e proteger suas comunidades. Abaixo deles estavam os karls, que eram homens e mulheres livres, principalmente agricultores, artesãos, comerciantes e guerreiros, formando a base da economia e da vida social. Na base da pirâmide estavam os thralls, escravos capturados em guerras ou nascidos nessa condição, que realizavam trabalhos pesados nas fazendas, nas casas e nas construções. Apesar da hierarquia, era possível mudar de posição social, especialmente por meio de feitos em batalha, riqueza adquirida no comércio ou libertação da escravidão.</p>
-
-<h2>Vida cotidiana</h2>
-<p>A vida cotidiana dos nórdicos girava em torno da família, do trabalho agrícola e das atividades ligadas ao mar. As moradias eram geralmente casas longas feitas de madeira, pedra ou turfa, com um grande salão central onde a família cozinhava, trabalhava e dormia. A alimentação era baseada em cereais como cevada e aveia, além de carne de gado, porco, peixe, laticínios, frutas silvestres e vegetais, com conservação por defumação, secagem ou salga. O vestuário era feito principalmente de lã, linho e couro, com roupas simples, porém funcionais, adaptadas ao clima frio. Homens e mulheres usavam túnicas, mantos e capas presas por broches, e as roupas podiam indicar status social por meio de cores, bordados e acessórios.</p>
-
-<h2>Leis e Justiça</h2>
-<p>Os nórdicos não possuíam códigos legais escritos em grande parte da Era Viking, mas seguiam leis orais transmitidas por especialistas chamados lawspeakers. A principal instituição jurídica era o Thing, assembleia onde homens livres se reuniam para resolver disputas, criar leis e julgar crimes. As decisões buscavam compensações financeiras, como multas, em vez de punições físicas, com o objetivo de evitar ciclos de vingança entre famílias. Conflitos mais graves podiam resultar em exílio ou perda de direitos. Esse sistema jurídico coletivo reforçava a coesão social, a responsabilidade comunitária e o respeito às tradições, sendo um dos pilares da organização política nórdica.</p>
-
-<hr>
-
-<h1>Capítulo 3 — Religião e Crenças</h1>
-
-<h2>Mitologia Nórdica</h2>
-<p>A mitologia nórdica era um conjunto complexo de crenças que explicavam a origem do mundo, a natureza, o destino dos deuses e o papel dos seres humanos. Entre os principais deuses estavam Odin, associado à sabedoria, à guerra e à poesia; Thor, deus do trovão e protetor dos homens; Freya, ligada ao amor, à fertilidade e à magia; e Loki, figura ambígua ligada à astúcia, ao engano e à transformação. Além dos deuses, os mitos incluíam gigantes, anões, elfos, monstros e criaturas sobrenaturais, como o lobo Fenrir e a serpente Jörmungandr. Essas histórias explicavam fenômenos naturais, valores sociais e o destino final do universo, culminando no Ragnarök, a batalha que marcaria o fim do mundo conhecido.</p>
-
-<h2>Rituais e cerimônias</h2>
-<p>Os nórdicos realizavam rituais religiosos chamados blóts, que envolviam oferendas de alimentos, bebidas, animais e, em casos raros, sacrifícios humanos, com o objetivo de agradar aos deuses e garantir fertilidade, proteção e prosperidade. Esses rituais ocorriam em locais sagrados, como bosques, fontes, pedras ou templos, e eram conduzidos por líderes comunitários ou chefes religiosos. Festivais importantes, como o Yule, celebrado no inverno, marcavam ciclos naturais, como o retorno da luz solar, e reforçavam laços sociais por meio de banquetes, cantos e cerimônias coletivas. A religião estava profundamente integrada ao cotidiano, não sendo separada da vida social ou política.</p>
-
-<h2>Crença na vida após a morte</h2>
-<p>Os nórdicos acreditavam que o destino da alma após a morte dependia principalmente da forma como a pessoa viveu e morreu. Guerreiros mortos em combate podiam ser levados pelas valquírias ao Valhalla, salão de Odin, onde treinariam diariamente para a batalha final do Ragnarök. Outros mortos iam para Helheim, reino governado pela deusa Hel, um local associado mais à continuidade da existência do que a punição. Algumas tradições também mencionavam Fólkvangr, domínio de Freya, para onde parte dos guerreiros era levada. Essas crenças aparecem nas sagas e poemas épicos, que misturam simbolismo, moralidade e tradição oral para explicar a relação entre vida, morte e destino no universo nórdico.</p>
-
-<hr>
-
-<h1>Capítulo 4 — Língua e Escrita</h1>
-
-<h2>Língua Nórdica Antiga</h2>
-<p>A língua nórdica antiga fazia parte da família das línguas germânicas, ramo do indo-europeu, e era falada pelos povos escandinavos durante a Era Viking. Com o tempo, ela se dividiu em variantes regionais, principalmente o nórdico ocidental, falado na Noruega, Islândia e Ilhas Faroé, e o nórdico oriental, usado na Suécia e Dinamarca. Essas variações deram origem às línguas escandinavas modernas, como o norueguês, sueco, dinamarquês e islandês. Apesar das diferenças regionais, os falantes conseguiam se comunicar entre si, especialmente durante o período viking, o que facilitava o comércio, as alianças e a transmissão cultural.</p>
-
-<h2>Escrita Rúnica</h2>
-<p>Os nórdicos utilizavam a escrita rúnica, baseada em alfabetos chamados Futhark, nome derivado das seis primeiras runas. O Futhark mais antigo possuía 24 caracteres, enquanto o Futhark jovem, usado durante a Era Viking, tinha 16 runas adaptadas às mudanças fonéticas da língua. As runas eram gravadas principalmente em pedras, armas, joias, ferramentas e objetos de madeira, servindo para marcar nomes, registrar feitos, homenagear mortos ou invocar proteção espiritual. Além de sua função prática, as runas possuíam significado simbólico e mágico, sendo associadas à sabedoria divina de Odin e usadas em rituais, encantamentos e práticas religiosas.</p>
-
-<h2>Literatura Oral</h2>
-<p>A cultura nórdica era fortemente oral, com histórias transmitidas por gerações por meio de poemas, cantos e narrativas épicas. As Eddas, divididas em Poética e em Prosa, registradas séculos depois na Islândia, preservaram mitos sobre os deuses, a criação do mundo e o Ragnarök. As sagas narravam feitos de heróis, reis, exploradores e famílias, misturando eventos históricos com elementos lendários. Esses textos tinham papel central na educação, na preservação da memória coletiva e na transmissão de valores como honra, coragem, lealdade e destino.</p>
-
-<hr>
-
-<h1>Capítulo 5 — Vikings: Exploração e Conquistas</h1>
-
-<h2>Expansão e invasões</h2>
-<p>Durante a Era Viking, os nórdicos expandiram-se rapidamente por meio de rotas marítimas e fluviais que ligavam o Mar do Norte, o Mar Báltico e grandes rios da Europa Oriental. Suas embarcações avançadas permitiram ataques rápidos e inesperados a regiões costeiras e ribeirinhas. Inglaterra, Irlanda e Escócia foram frequentemente atacadas e parcialmente ocupadas, enquanto na França estabeleceram-se na região que ficou conhecida como Normandia. No leste europeu, avançaram pelos rios da atual Rússia e Ucrânia, influenciando a formação de Estados locais. Além das invasões, os vikings fundaram colônias permanentes nas Ilhas Britânicas, na Islândia, na Groenlândia e chegaram à América do Norte, em uma região chamada Vinlândia, localizada no atual Canadá, demonstrando sua capacidade de adaptação e exploração em territórios distantes.</p>
-
-<h2>Comércio e contatos</h2>
-<p>Os nórdicos não foram apenas guerreiros, mas também comerciantes ativos que conectaram diferentes regiões do mundo medieval. Transportavam peles, âmbar, mel, escravos, ferro e marfim em troca de prata, seda, especiarias e moedas vindas do mundo islâmico e do Império Bizantino. Uma das rotas mais importantes foi a rota do Volga, que ligava o Mar Báltico ao Mar Cáspio, facilitando o comércio com povos do Oriente Médio e da Ásia Central. Esses contatos promoveram intercâmbio cultural, tecnológico e econômico, integrando a Escandinávia a redes comerciais internacionais.</p>
-
-<h2>Principais batalhas e estrategistas</h2>
-<p>A história viking é marcada por líderes e guerreiros famosos que comandaram invasões e campanhas militares. Ragnar Lothbrok, figura semi-lendária, é associado a ataques contra a Inglaterra e a França no século IX. Seu filho, Ivar, o Sem-Ossos, liderou o Grande Exército Pagão que conquistou grande parte da Inglaterra anglo-saxônica. Harald Hardrada, rei da Noruega, destacou-se como estrategista e guerreiro experiente, tendo servido inclusive no Império Bizantino antes de tentar conquistar o trono inglês em 1066, evento que marcou simbolicamente o fim da Era Viking.</p>
-
-<hr>
-
-<h1>Capítulo 6 — Personagens Vikings Principais</h1>
-
-<h2>Líderes, exploradores, heróis lendários e personagens femininas</h2>
-<p>Entre os líderes e chefes, destacam-se figuras como Harald Hardrada, rei da Noruega, que governou com autoridade militar e participou de campanhas no Império Bizantino antes de tentar conquistar a Inglaterra em 1066, marcando o fim simbólico da Era Viking. Outro nome importante é Ivar, o Sem-Ossos, líder do Grande Exército Pagão que dominou grande parte da Inglaterra no século IX, consolidando o poder nórdico na região. Esses líderes deixaram impacto duradouro na política europeia, contribuindo para a formação de reinos e mudanças no equilíbrio de poder, sendo citados em crônicas anglo-saxônicas e sagas islandesas.</p>
-
-<p>Entre os exploradores, destaca-se Erik, o Vermelho, responsável pela colonização da Groenlândia no final do século X, abrindo caminho para assentamentos nórdicos no extremo norte do Atlântico. Seu filho, Leif Erikson, é reconhecido como o primeiro europeu a chegar à América do Norte, na região chamada Vinlândia, atual Canadá, cerca de cinco séculos antes de Colombo. Essas conquistas ampliaram significativamente o alcance geográfico dos nórdicos e demonstraram sua habilidade marítima, sendo registradas principalmente nas sagas islandesas, como a Saga de Erik, o Vermelho, e a Saga dos Groenlandeses.</p>
-
-<p>Os heróis lendários, como Ragnar Lothbrok, ocupam posição entre a história e o mito. Ragnar é descrito nas sagas como um grande guerreiro e conquistador que realizou expedições contra a Inglaterra e a França, tornando-se símbolo do ideal viking de coragem e ambição. Embora sua existência histórica seja debatida, suas histórias influenciaram profundamente a cultura nórdica e a tradição literária medieval, sendo preservadas principalmente em sagas e poemas épicos islandeses.</p>
-
-<p>As personagens femininas históricas e lendárias também tiveram papel relevante na sociedade nórdica. Lagertha, figura lendária descrita como escudeira e guerreira, simboliza a participação feminina em batalhas e lideranças militares, conforme narrado por cronistas medievais como Saxo Grammaticus. Freydís Eiríksdóttir, personagem histórica das sagas da Groenlândia, participou das expedições à Vinlândia e ficou conhecida por sua coragem em confrontos contra povos indígenas. Essas mulheres demonstram que, embora a sociedade fosse patriarcal, as mulheres nórdicas podiam exercer influência social, política e militar, conforme registrado em sagas, crônicas e tradições orais.</p>
-
-<p>Ivar, o Sem-Ossos, foi um dos maiores líderes vikings do século IX e comandante do Grande Exército Pagão que invadiu a Inglaterra. Destacou-se por sua inteligência estratégica, conquistando a Nortúmbria e derrotando o reino da Ânglia Oriental, onde executou o rei Edmundo. Também governou partes da Irlanda, especialmente Dublin. Seu principal legado foi a consolidação do domínio viking nas Ilhas Britânicas e a transformação do equilíbrio político da Inglaterra medieval.</p>
-
-<p>Canuto, o Grande, foi um dos mais poderosos reis vikings do início do século XI. Nascido por volta de 995, tornou-se rei da Inglaterra em 1016 após derrotar os anglo-saxões, consolidando o domínio dinamarquês sobre o país. Em seguida, assumiu também os tronos da Dinamarca e da Noruega, formando um vasto império conhecido como Império do Mar do Norte, que uniu politicamente grandes áreas da Escandinávia e das Ilhas Britânicas. Seu governo destacou-se pela estabilidade, pela organização administrativa e pela integração entre tradições nórdicas e cristãs. Canuto apoiou a Igreja, respeitou as leis locais e promoveu a paz interna, fortalecendo o comércio e a autoridade real. Seu legado é o de um governante eficaz que transformou o poder viking em um Estado consolidado dentro da Europa medieval.</p>
-
-<hr>
-
-<h1>Capítulo 7 — Fim da Era Viking e Transição</h1>
-
-<h2>Razões para o declínio</h2>
-<p>O declínio da Era Viking ocorreu principalmente entre os séculos XI e XII, impulsionado pela cristianização da Escandinávia e pela centralização dos reinos nórdicos. A conversão ao cristianismo enfraqueceu antigas tradições pagãs e reduziu práticas como saques e guerras motivadas por prestígio religioso, além de integrar os nórdicos às normas políticas e culturais da Europa cristã. Ao mesmo tempo, a formação de monarquias mais fortes na Noruega, Suécia e Dinamarca trouxe maior controle estatal, leis unificadas e exércitos organizados, substituindo expedições independentes por estruturas políticas estáveis e territoriais.</p>
-
-<h2>Inserção na Europa medieval</h2>
-<p>Com o fim das invasões, os povos nórdicos foram progressivamente integrados aos reinos europeus existentes, participando das redes políticas, econômicas e religiosas do continente. Muitos vikings estabeleceram-se definitivamente em regiões como Inglaterra, Irlanda, França e Rússia, misturando-se às populações locais e adotando suas línguas, costumes e sistemas de governo. Esse processo resultou em profundas mudanças culturais, como a substituição da religião pagã pelo cristianismo, o uso do alfabeto latino no lugar das runas e a incorporação dos nórdicos às estruturas feudais da Europa medieval, consolidando sua transformação de guerreiros marítimos em sociedades estáveis e organizadas.</p>
-
-<hr>
-
-<h1>Capítulo 8 — Atualmente</h1>
-
-<h2>Na cultura popular</h2>
-<p>A cultura viking exerce forte influência no imaginário moderno, aparecendo em filmes, séries, livros, quadrinhos e jogos eletrônicos. Produções audiovisuais retratam os nórdicos como guerreiros, exploradores e personagens épicos, muitas vezes misturando fatos históricos com elementos mitológicos. Jogos e obras de ficção utilizam símbolos como runas, deuses e navios longos para criar narrativas envolventes, o que contribui para manter o interesse popular pela Era Viking, mesmo que nem sempre representem a história de forma totalmente fiel.</p>
-
-<h2>Na Escandinávia moderna</h2>
-<p>Na Escandinávia atual, o legado viking é preservado como parte fundamental da identidade cultural. Muitas tradições, nomes, símbolos e costumes têm origem nórdica, e cidades mantêm referências históricas em sua arquitetura e memória coletiva. Festivais temáticos, feiras medievais e reconstruções históricas permitem que o público experimente aspectos da vida viking, como vestimentas, combates simulados, música e artesanato, reforçando o vínculo entre passado e presente.</p>
-
-<h2>Estudos e arqueologia</h2>
-<p>A arqueologia tem ampliado significativamente o conhecimento sobre os vikings por meio de escavações de navios funerários, vilas, fortalezas, ferramentas e objetos do cotidiano. Novas descobertas ajudam a corrigir estereótipos, mostrando que os nórdicos eram também agricultores, comerciantes e artesãos, além de guerreiros. Museus especializados na Escandinávia e em outras partes da Europa exibem esses achados, promovendo pesquisas acadêmicas e divulgação histórica, o que mantém o estudo da cultura nórdica em constante atualização.</p>
-
-<hr>
-
-<h1>Capítulo Extra — Curiosidades</h1>
-
-<p>Os vikings não usavam capacetes com chifres, como é popularmente retratado. Essa imagem surgiu no século XIX em óperas e ilustrações românticas, mas não há evidências arqueológicas desse costume. Na realidade, seus capacetes eram simples, feitos de ferro ou couro, focados em proteção e mobilidade.</p>
-
-<p>Os vikings acreditavam que palavras tinham poder mágico. Poemas, cânticos e runas eram usados não apenas como expressão artística, mas como formas de proteção espiritual, cura e até maldição. Odin, segundo os mitos, sacrificou um olho para obter sabedoria e passou nove dias pendurado na árvore do mundo, Yggdrasil, para conquistar o conhecimento das runas.</p>
-
-<h2>Águia de Sangue</h2>
-<p>O sangue-águia (blood eagle) é um dos rituais de execução mais famosos e controversos atribuídos aos vikings. Segundo descrições presentes em sagas nórdicas medievais, a vítima era colocada de bruços, e suas costas eram abertas ao longo da coluna vertebral. Em seguida, as costelas eram separadas e puxadas para fora, formando algo semelhante a asas, e os pulmões eram extraídos e colocados sobre essas estruturas, criando a imagem simbólica de uma águia. Esse ritual estaria ligado a punições extremas ou sacrifícios dedicados ao deus Odin, especialmente contra inimigos considerados traidores ou responsáveis por grandes ofensas.</p>
-
-<h2>Criação do Mundo</h2>
-<p>Na mitologia nórdica, Odin participou da criação do mundo após a morte do gigante primordial Ymir, um ser surgido do encontro entre o gelo de Niflheim e o fogo de Muspelheim, no vazio original chamado Ginnungagap. Odin, junto de seus irmãos Vili e Vé, matou Ymir e usou seu corpo para formar o universo. De sua carne surgiu a terra, de seu sangue vieram os mares e rios, de seus ossos formaram-se as montanhas, de seus dentes e fragmentos ósseos nasceram as pedras, e de seu crânio foi feito o céu, sustentado por quatro anões que representavam os pontos cardeais.</p>
-
-<p>Das sobrancelhas de Ymir, os deuses criaram Midgard, o mundo dos humanos, como uma fortaleza para protegê-los dos gigantes. Faíscas do reino do fogo foram colocadas no céu para formar o sol, a lua e as estrelas. Mais tarde, Odin e seus irmãos criaram os primeiros humanos, Ask e Embla, a partir de troncos de árvores, concedendo-lhes vida, consciência, fala e sentidos. Assim, Odin não apenas participou da formação física do mundo, mas também da criação da humanidade, estabelecendo a ordem cósmica que sustentaria os nove mundos da mitologia nórdica.</p>
-
-<p>Outro mito importante é o de Balder, deus da luz e da pureza, cuja morte causou luto entre os deuses e anunciou o início do caminho para o Ragnarök. Ele foi morto por uma flecha de visco, lançada sem intenção por seu irmão Höðr, manipulada por Loki, mostrando como o destino era inevitável na visão nórdica.</p>
-
-<p>Um dos contos mais famosos é o de Thor e a serpente Jörmungandr, em que o deus do trovão pesca a criatura gigante que circunda o mundo usando um boi como isca. Quando Thor quase a derrota, o gigante Hymir corta a linha por medo, permitindo que a serpente escape, mas profetizando o confronto final entre ambos no Ragnarök.</p>
-
-<p>Outro conto importante é o de Fenrir, o lobo gigante destinado a matar Odin no Ragnarök. Os deuses tentaram prendê-lo, mas apenas conseguiram com uma corrente mágica chamada Gleipnir, feita de elementos impossíveis como o som dos passos de um gato e a respiração de um peixe. Como sacrifício para enganá-lo, o deus Tyr perdeu a mão.</p>
-
-<h1>Capítulo de Magia - Parte 01 </h1>
-<h2>O que são as Runas?</h2>
-
-<p>As runas são muito mais do que simples símbolos gravados em madeira, pedra ou metal. Elas representam caracteres do antigo alfabeto germânico, conhecido como Futhark, utilizado pelos povos nórdicos e germânicos. Diferente de uma escrita comum, cada runa carregava consigo um significado profundo, capaz de transmitir mensagens mágicas, espirituais e até proféticas.</p>
-
-<p>A própria palavra “runa” já revela sua natureza misteriosa. Derivada de termos que significam “segredo”, “sussurro” ou “mistério”, a palavra indica que esses símbolos eram percebidos como portadores de sabedoria oculta, reservada apenas àqueles preparados para compreender seu poder.</p>
-
-<p>Na tradição nórdica, a origem das runas está ligada a uma das figuras mais emblemáticas da mitologia: Odin, o deus supremo. Diz-se que, em busca de conhecimento absoluto, Odin se sacrificou pendurado na árvore do mundo, a Yggdrasil, por nove dias e nove noites. Neste período de dor e contemplação, ele adquiriu a visão das runas e, com ela, o poder sagrado de compreender e manipular o mundo através dos símbolos.</p>
-
-<p>Assim, as runas não eram apenas letras para registrar palavras; eram canais de energia e sabedoria, capazes de guiar decisões, revelar verdades ocultas e conectar o praticante a forças espirituais muito além do que os olhos humanos podem ver.</p>
-
-<h2>Tabela das Runas do Futhark Antigo</h2>
-
-<table border="1">
-  <thead>
-    <tr>
-      <th>Símbolo</th>
-      <th>Nome da Runa</th>
-      <th>Significado / Interpretação</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>ᚠ</td><td>Fehu</td><td>Riqueza, prosperidade, fortuna material</td></tr>
-    <tr><td>ᚢ</td><td>Uruz</td><td>Força, coragem, vitalidade, saúde física</td></tr>
-    <tr><td>ᚦ</td><td>Thurisaz</td><td>Proteção, desafio, reação a obstáculos</td></tr>
-    <tr><td>ᚩ</td><td>Ansuz</td><td>Comunicação, sabedoria, inspiração divina</td></tr>
-    <tr><td>ᚱ</td><td>Raido</td><td>Viagem, movimento, jornada física ou espiritual</td></tr>
-    <tr><td>ᚲ</td><td>Kaunan / Kenaz</td><td>Conhecimento, criatividade, iluminação</td></tr>
-    <tr><td>ᚷ</td><td>Gebo</td><td>Doação, troca, parceria, equilíbrio entre dar e receber</td></tr>
-    <tr><td>ᚹ</td><td>Wunjo</td><td>Alegria, harmonia, realização, satisfação</td></tr>
-    <tr><td>ᚺ / ᚻ</td><td>Hagalaz</td><td>Ruptura, mudanças súbitas, forças naturais incontroláveis</td></tr>
-    <tr><td>ᚾ</td><td>Nauthiz</td><td>Necessidade, resistência, aprendizado através de dificuldade</td></tr>
-    <tr><td>ᛁ</td><td>Isa</td><td>Estagnação, pausa, reflexão, autocontrole</td></tr>
-    <tr><td>ᛃ</td><td>Jera</td><td>Ciclos, colheita, recompensa de esforços passados</td></tr>
-    <tr><td>ᛇ</td><td>Eihwaz</td><td>Proteção, resistência, conexão espiritual profunda</td></tr>
-    <tr><td>ᛈ</td><td>Perthro</td><td>Mistério, destino, revelação oculta, magia</td></tr>
-    <tr><td>ᛉ</td><td>Algiz</td><td>Proteção, defesa, conexão espiritual, aviso divino</td></tr>
-    <tr><td>ᛋ</td><td>Sowilo</td><td>Sucesso, vitória, energia do sol, clareza</td></tr>
-    <tr><td>ᛏ</td><td>Tiwaz</td><td>Justiça, coragem, liderança, honra</td></tr>
-    <tr><td>ᛒ</td><td>Berkana</td><td>Crescimento, fertilidade, regeneração, renascimento</td></tr>
-    <tr><td>ᛖ</td><td>Ehwaz</td><td>Movimento, progresso, parceria, fidelidade</td></tr>
-    <tr><td>ᛗ</td><td>Mannaz</td><td>Humanidade, sociedade, autoconsciência, relações sociais</td></tr>
-    <tr><td>ᛚ</td><td>Laguz</td><td>Água, intuição, emoções, fluxo da vida</td></tr>
-    <tr><td>ᛝ</td><td>Ingwaz</td><td>Fertilidade, potencial criativo, novos começos</td></tr>
-    <tr><td>ᛟ</td><td>Othala</td><td>Herança, lar, ancestralidade, estabilidade</td></tr>
-    <tr><td>ᛞ</td><td>Dagaz</td><td>Clareza, despertar, transformação, novos horizontes</td></tr>
-  </tbody>
-</table>
-
-<h1>Parte -  02 🎲</h1>
-<h2>O “Jogo” das Runas — Adivinhação e Rituais de Interpretação</h2>
-
-<p>Assim como o Tarot, as runas também podem ser usadas como um instrumento de adivinhação, permitindo que o praticante acesse orientações, reflexões e insights sobre sua vida. Esse método, conhecido como “jogo das runas”, não é apenas uma tradução de símbolos; é uma prática que exige intuição, respeito e concentração meditativa.</p>
-
-<h2>Métodos Comuns de Tiragem</h2>
-
-<p><strong>Tirada simples:</strong> Uma única runa é escolhida para fornecer uma resposta direta ou orientação clara sobre uma questão específica.</p>
-
-<p><strong>Três runas:</strong> Representa conceitos como passado – presente – futuro ou mente – corpo – espírito, dependendo da intenção do praticante.</p>
-
-<p><strong>Círculo ou Mandala rúnica:</strong> Runas são lançadas sobre um tecido ou círculo desenhado, e a posição relativa de cada runa guia a interpretação, revelando conexões e padrões ocultos.</p>
-
-<h2>Interpretação</h2>
-
-<p>A leitura das runas vai muito além de uma simples tradução literal de seus símbolos. É uma prática que exige sensibilidade, concentração e abertura para receber insights. Cada runa escolhida carrega vibrações que interagem com a energia do consultante.</p>
-
-<p>Muitas tradições antigas recomendam o uso de runas feitas de materiais naturais, como madeira, pedra ou osso, preparadas com cuidado e intenção. Algumas culturas realizavam bênçãos ou vibrações sonoras para energizá-las.</p>
-
-<p>Ao jogar as runas, o praticante entra em um estado de atenção meditativa, onde símbolos antigos tornam-se portais de reflexão, ajudando a compreender o presente, revelar o futuro e equilibrar forças interiores.</p>
-
-<h1>Parte - 03 🎤</h1>
-<h2>Galdr — Encantamentos e Vibrações Sonoras</h2>
-
-<p>Na tradição nórdica, Galdr (plural galdrar) é a prática de entoar sons, sílabas ou palavras com intenção mágica, frequentemente acompanhando o uso das runas ou de outros símbolos sagrados. Cada som possui uma vibração específica, capaz de ativar ou amplificar o poder espiritual contido nas runas.</p>
-
-<p>Acredita-se que, ao vocalizar o galdr, o praticante altera a energia ao seu redor, criando uma ponte entre o mundo físico e os planos espirituais.</p>
-
-<h2>Seiðr — Viagem Espiritual e Xamanismo Nórdico 🌀</h2>
-
-<p>Outro aspecto profundo da magia nórdica é o Seiðr, prática ritual que envolve transe, encantamentos e viagens espirituais. Era conduzido por völvas, seiðkonur e seiðmenn.</p>
-
-<p>Os rituais de Seiðr eram usados para:</p>
-<p>• Cura espiritual e física</p>
-<p>• Transformações interiores</p>
-<p>• Visões sobre o presente e o futuro</p>
-<p>• Alterações de eventos ou influências sobre outros</p>
-
-<p>Durante o transe, o praticante acessava estados de consciência alterados, comunicando-se com forças além do mundo humano.</p>
-
-<h2>Stafir e Talismãs 🧿</h2>
-
-<p>Na tradição islandesa, Stafir (singular stafur) são símbolos mágicos usados para encantamentos, proteção ou objetivos específicos, preservados em manuscritos medievais.</p>
-
-<p>Um exemplo famoso é o <strong>Vegvísir</strong>, conhecido como “o compasso mágico”, um talismã de orientação e proteção.</p>
-
-<h2>Talismãs e Ativação</h2>
-
-<p>Talismãs rúnicos podem ser gravados em colares, pedras ou objetos sagrados. Para ativá-los, utilizam-se práticas como:</p>
-
-<p>• Respiração focada</p>
-<p>• Entoação de galdr</p>
-<p>• Meditação</p>
-<p>• Ofertas aos deuses ou aos elementos naturais</p>
-
-<p>Assim, o talismã deixa de ser apenas um objeto físico e se transforma em um canal de energia e intenção.</p>
+      <img src="capas/Vikings/Vikings.jpg" alt="Vikings: Origem e Contos" class="img-esquerda">
+
+      <h2>CAPÍTULO 01 — ORIGEM E CONTEXTO GEOGRÁFICO</h2>
+
+      <p>
+      Os povos nórdicos protagonizaram a chamada Era Viking entre aproximadamente os séculos VIII e XI d.C.,
+      com o marco inicial frequentemente associado ao ataque ao mosteiro de Lindisfarne, na Inglaterra, em 793,
+      e o encerramento simbólico na tentativa de invasão inglesa por Harald Hardrada em 1066.
+      O termo “viking” não designava uma etnia única, mas sim expedições marítimas voltadas tanto à pirataria
+      quanto ao comércio e à exploração — enquanto a maior parte da população escandinava permanecia em terra
+      como camponeses, artesãos e criadores.
+      </p>
+
+      <p>
+      A expansão ocorreu pela combinação de crescimento populacional, escassez de terras férteis, disputas
+      políticas internas e um salto tecnológico na construção naval. Seus barcos de quilha rasa,
+      como os rápidos <em>drakkars</em> (usados em incursões costeiras e fluviais) e os <em>knarrs</em> (mais
+      largos para carga e travessias oceânicas), permitiam navegar tanto em mar aberto quanto subir rios rasos
+      no interior da Europa.
+      </p>
+
+      <h3>Onde Viveram</h3>
+      <p>
+      Os nórdicos habitavam originalmente a Escandinávia — atual Noruega, Suécia e Dinamarca.
+      A Noruega possuía litoral recortado por fiordes voltado à pesca e navegação no Atlântico Norte; a Suécia
+      era marcada por florestas densas e grandes rotas fluviais que levavam ao Báltico e ao leste europeu; e a
+      Dinamarca tinha planícies mais férteis, servindo como base para expedições à Europa Ocidental.
+      </p>
+
+      <p>
+      A partir dessas regiões, estabeleceram colônias, reinos e entrepostos nas Ilhas Britânicas (formando o
+      território do <em>Danelaw</em>), na Irlanda (como Dublin), na França (onde fundaram a Normandia), na
+      Islândia, na Groenlândia e na América do Norte (Vinlândia, no atual Canadá), cerca de cinco séculos antes
+      de Cristóvão Colombo.
+      </p>
+
+      <h3>Ambiente e Geografia</h3>
+      <p>
+      O clima frio, com invernos longos e verões curtos, limitava o cultivo agrícola e obrigava as comunidades a
+      combinar lavoura com pecuária, pesca, caça e comércio. A abundância de madeira favoreceu a
+      construção de moradias, ferramentas e embarcações, moldando uma cultura resiliente e fortemente voltada ao mar.
+      </p>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO 02 ================= -->
+
+      <h2>CAPÍTULO 02 — SOCIEDADE E COSTUMES</h2>
+
+      <p>
+      A sociedade nórdica era organizada em clãs e comunidades locais hierárquicas, mas com certa mobilidade social
+      baseada em feitos de guerra, alianças matrimoniais e riqueza obtida no comércio.
+      </p>
+
+      <h3>Estrutura Social</h3>
+      <ul>
+        <li><strong>Reis (konungr):</strong> administradores regionais cuja autoridade se apoiava em lealdade, prestígio e alianças familiares.</li>
+        <li><strong>Nobres (jarls):</strong> grandes proprietários de terras, chefes militares e líderes de comitivas de guerreiros.</li>
+        <li><strong>Homens livres (karls):</strong> a base da sociedade — agricultores, pescadores, artesãos, comerciantes e guerreiros.</li>
+        <li><strong>Escravos (thralls):</strong> prisioneiros de guerra ou pessoas endividadas que executavam os trabalhos mais pesados.</li>
+      </ul>
+
+      <h3>O Papel das Mulheres</h3>
+      <p>
+      As mulheres nórdicas administravam propriedades e fazendas durante as longas viagens marítimas dos maridos,
+      podiam possuir terras, pedir divórcio e negociar com mercadores. Mulheres da elite também
+      se destacavam pelo uso de joias e broches de bronze, osso ou âmbar, enquanto as sagas preservam a memória
+      das chamadas “damas de escudo” (<em>skjaldmær</em>).
+      </p>
+
+      <h3>Vida Cotidiana</h3>
+      <p>
+      As famílias viviam em casas longas (<em>longhouses</em>) construídas com madeira, pedra ou turfa, onde um
+      salão central com lareira abrigava atividades domésticas, trabalho artesanal e sono. A dieta
+      incluía cevada, aveia, centeio, trigo, pão, queijos, bagas e carnes conservadas por defumação ou salga,
+      acompanhadas de água, leite ou cerveja fraca.
+      </p>
+
+      <h3>Leis e Justiça</h3>
+      <p>
+      As leis eram transmitidas oralmente por especialistas chamados <em>lawspeakers</em> e debatidas no
+      <em>Thing</em>, assembleia de homens livres onde disputas eram julgadas e decisões políticas eram votadas.
+      Para evitar ciclos infinitos de vingança entre clãs, privilegiavam-se compensações financeiras (multas),
+      reservando o exílio (declaração de fora-da-lei) para crimes graves.
+      </p>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO 03 ================= -->
+
+      <h2>CAPÍTULO 03 — RELIGIÃO E MITOLOGIA NÓRDICA</h2>
+
+      <p>
+      A religião nórdica não era separada da vida cotidiana nem possuía um livro sagrado único. Baseava-se no
+      culto aos deuses e aos ancestrais, em rituais comunitários e na oposição entre ordem (deuses) e caos
+      (gigantes e monstros).
+      </p>
+
+      <h3>Os Nove Mundos e Yggdrasil</h3>
+      <p>
+      O cosmos nórdico era estruturado em nove mundos interligados pela árvore gigante <em>Yggdrasil</em>, o
+      freixo cósmico. Entre eles destacavam-se Asgard (morada dos Æsir), Vanaheim (Vanir),
+      Midgard (mundo dos humanos), Jotunheim (gigantes), Alfheim (elfos luminosos), Svartalfheim/Nidavellir
+      (anões e elfos escuros), Niflheim (gelo primordial), Muspelheim (fogo) e Helheim (reino dos mortos).
+      </p>
+
+      <h3>Principais Deuses</h3>
+      <ul>
+        <li><strong>Odin:</strong> deus da sabedoria, da guerra, da poesia, das runas e da magia; sacrifica um olho e se pendura em Yggdrasil pelo conhecimento.</li>
+        <li><strong>Thor:</strong> deus do trovão e protetor dos humanos e de Asgard, portador do martelo Mjölnir.</li>
+        <li><strong>Freya e Freyr (Vanir):</strong> ligados à fertilidade, prosperidade, amor e magia espiritual.</li>
+        <li><strong>Frigg:</strong> esposa de Odin, protetora do lar e do casamento, associada à vidência.</li>
+        <li><strong>Tyr:</strong> deus da guerra, da coragem e da justiça, que perde a mão ao aprisionar o lobo Fenrir.</li>
+        <li><strong>Loki:</strong> figura ambígua da astúcia e transformação, pai de Fenrir, Jörmungandr e Hel.</li>
+      </ul>
+
+      <h3>Rituais, Cerimônias e Pós-Morte</h3>
+      <p>
+      Os <em>blóts</em> eram cerimônias sazonais de oferenda de alimentos, bebidas e animais conduzidas por chefes
+      locais (como o <em>goði</em>) para assegurar colheitas e proteção. Após a morte, guerreiros
+      caídos em combate eram escolhidos pelas valquírias para o <em>Valhalla</em> (Odin) ou <em>Fólkvangr</em>
+      (Freya), onde aguardariam o <em>Ragnarök</em>; os demais seguiam para <em>Helheim</em>.
+      </p>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO 04 ================= -->
+
+      <h2>CAPÍTULO 04 — LÍNGUA, ESCRITA E TRADIÇÃO ORAL</h2>
+
+      <p>
+      O nórdico antigo pertence à família germânica e era compreendido em toda a Escandinávia, Islândia e Ilhas
+      Faroé com variações regionais entre o nórdico ocidental e o oriental.
+      </p>
+
+      <h3>Escrita Rúnica</h3>
+      <p>
+      Os escandinavos empregaram o <em>Futhark Antigo</em> (24 runas, cerca de 150–800 d.C.) e, durante a Era
+      Viking, o <em>Futhark Jovem</em> (16 runas, cerca de 800–1100 d.C.), gravando inscrições em pedras rúnicas,
+      armas, joias e madeira para registrar feitos, homenagear mortos e invocar proteção.
+      </p>
+
+      <h3>Eddas, Sagas e Poesia Skáldica</h3>
+      <p>
+      Quase tudo o que conhecemos da mitologia foi registrado na Islândia no século XIII, cerca de dois séculos
+      após a cristianização oficial da ilha em 1000 d.C.:
+      </p>
+      <ul>
+        <li><strong>Edda em Prosa:</strong> escrita por Snorri Sturluson como manual para poetas jovens preservarem as metáforas tradicionais (<em>kenningar</em>).</li>
+        <li><strong>Edda Poética (ou em Verso):</strong> compilação anônima preservada no <em>Codex Regius</em> (c. 1270), reunindo poemas mitológicos e heróicos em verso aliterativo.</li>
+        <li><strong>Poesia Skáldica:</strong> poemas de corte mais complexos, criados para exaltar reis e guerreiros reais como Olaf Tryggvason e Egil Skallagrímsson.</li>
+        <li><strong>Sagas:</strong> narrativas em prosa que misturam história familiar, colonização e lendas, como a <em>Saga de Erik, o Vermelho</em> e a <em>Saga dos Groenlandeses</em>.</li>
+      </ul>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO 05 ================= -->
+
+      <h2>CAPÍTULO 05 — EXPLORAÇÃO, COMÉRCIO E CONQUISTAS</h2>
+
+      <p>
+      As expedições nórdicas conectaram o Atlântico Norte ao Báltico, ao Mar Negro e ao Mediterrâneo, unindo guerra,
+      colonização agrícola e comércio internacional de longa distância.
+      </p>
+
+      <h3>Rotas Comerciais</h3>
+      <p>
+      Enquanto noruegueses e dinamarqueses avançaram principalmente para o oeste (Ilhas Britânicas, França, Islândia
+      e Groenlândia), os suecos (varegues) navegaram pelos rios da Europa Oriental, como o Volga e o Dnieper,
+      trocando peles, âmbar, mel, ferro e marfim por prata, seda, especiarias e moedas do Império Bizantino e do
+      mundo islâmico. Cidades mercantis como Hedeby (Heidiba), Ribe e Sigtuna tornaram-se
+      grandes centros econômicos da época.
+      </p>
+
+      <h3>Incursões e Conquistas</h3>
+      <p>
+      O impacto militar nórdico ajudou a acelerar a descentralização política da Europa Ocidental e o fortalecimento
+      de castelos e defesas locais. Na Inglaterra, o avanço do Grande Exército Pagão estabeleceu o
+      domínio escandinavo conhecido como <em>Danelaw</em>; na França, o acordo que cedeu terras ao
+      líder Rollo deu origem ao Ducado da Normandia.
+      </p>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO 06 ================= -->
+
+      <h2>CAPÍTULO 06 — PERSONAGENS PRINCIPAIS</h2>
+
+      <p>
+      As crônicas anglo-saxônicas, francas, bizantinas e islandesas registram governantes, exploradores e figuras
+      lendárias que marcaram o período.
+      </p>
+
+      <h3>Harald Hardrada — O Último Grande Rei Viking</h3>
+      <p>
+      Rei da Noruega que serviu na famosa Guarda Varegue do Império Bizantino antes de tentar conquistar o trono
+      inglês em 1066. Sua derrota na Batalha de Stamford Bridge marca simbolicamente o fim da Era Viking.
+      </p>
+
+      <h3>Ivar, o Sem-Ossos</h3>
+      <p>
+      Filho lendário de Ragnar Lothbrok e um dos comandantes do Grande Exército Pagão que invadiu a Inglaterra no
+      século IX, destacando-se pela atuação estratégica na Nortúmbria, na Ânglia Oriental e em Dublin.
+      </p>
+
+      <h3>Canuto, o Grande</h3>
+      <p>
+      Rei da Inglaterra (a partir de 1016), Dinamarca e Noruega, consolidou o chamado Império do Mar do Norte.
+      Alinhou tradições nórdicas e cristãs, apoiou a Igreja e manteve paz interna e prosperidade comercial.
+      </p>
+
+      <h3>Erik, o Vermelho e Leif Erikson</h3>
+      <p>
+      Erik liderou o assentamento nórdico na Groenlândia no final do século X; seu filho, Leif Erikson, alcançou
+      a região de Vinlândia (América do Norte) por volta do ano 1000.
+      </p>
+
+      <h3>Ragnar Lothbrok</h3>
+      <p>
+      Figura semi-lendária das sagas associada a expedições contra a Inglaterra e a França no século IX,
+      eternizada como símbolo do ideal viking de coragem e ambição.
+      </p>
+
+      <h3>Lagertha e Freydís Eiríksdóttir</h3>
+      <p>
+      Lagertha é celebrada como escudeira lendária na crônica de Saxo Grammaticus, enquanto Freydís aparece nas
+      sagas da Groenlândia pela firmeza durante as expedições à Vinlândia.
+      </p>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO 07 ================= -->
+
+      <h2>CAPÍTULO 07 — FIM DA ERA VIKING E LEGADO ATUAL</h2>
+
+      <p>
+      Entre os séculos XI e XII, o mundo nórdico passou por profunda transformação política e religiosa.
+      </p>
+
+      <h3>Declínio e Cristianização</h3>
+      <p>
+      A conversão ao cristianismo e a consolidação de monarquias centralizadas na Noruega, Suécia e Dinamarca
+      enfraqueceram antigas expedições independentes de saque, substituindo-as por Estados tributários, leis
+      escritas, o alfabeto latino e alianças integradas à Europa medieval.
+      </p>
+
+      <h3>Herança Moderna e Arqueologia</h3>
+      <p>
+      Hoje o legado viking vive na identidade escandinava, em museus, na arqueologia moderna (que revelou vilas,
+      navios funerários e rotas comerciais) e na cultura popular — filmes, séries, livros, quadrinhos e jogos.
+      </p>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO EXTRA — CURIOSIDADES ================= -->
+
+      <h2>CAPÍTULO EXTRA — CURIOSIDADES E MITOS</h2>
+
+      <h3>Capacetes com Chifres e Crânios</h3>
+      <p>
+      Não existe nenhuma evidência arqueológica de que os vikings usassem capacetes com chifres — a imagem nasceu
+      em ilustrações e óperas românticas do século XIX. Do mesmo modo, a história de que bebiam vinho
+      no crânio dos inimigos surgiu de um erro de tradução de uma metáfora poética nórdica.
+      </p>
+
+      <h3>Águia de Sangue</h3>
+      <p>
+      Descrito em sagas medievais como uma execução extrema dedicada a Odin, o ritual tem autenticidade histórica
+      debatida entre especialistas, que discutem se era prática real ou recurso literário de horror.
+      </p>
+
+      <h3>Criação do Mundo e Grandes Mitos</h3>
+      <p>
+      Odin, Vili e Vé moldaram o cosmos a partir do gigante primordial Ymir em <em>Ginnungagap</em>, ergueram
+      Midgard e criaram Ask e Embla. Já a morte de Balder (por Höðr, manipulado por Loki) prenuncia o Ragnarök,
+      enquanto a pesca da serpente Jörmungandr por Thor e a prisão do lobo Fenrir com a corrente mágica Gleipnir
+      (ao custo da mão de Tyr) estão entre os relatos mais célebres das <em>Eddas</em>.
+      </p>
+
+      <hr>
+
+      <!-- ================= CAPÍTULO EXTRA — MAGIA E RUNAS ================= -->
+
+      <h2>CAPÍTULO EXTRA — MAGIA, RUNAS E PRÁTICAS</h2>
+
+      <p>
+      Na literatura nórdica medieval, a magia era vista de forma eticamente neutra e aparecia em três grandes
+      frentes: magia rúnica, <em>galdr</em> (cânticos) e <em>seiðr</em> (transe espiritual).
+      </p>
+
+      <h3>O Que São as Runas</h3>
+      <p>
+      Derivada de termos ligados a “segredo” ou “mistério”, a palavra runa designa os caracteres do <em>Futhark</em>,
+      conquistados segundo o mito por Odin após nove dias e nove noites suspenso em Yggdrasil.
+      </p>
+
+      <h3>Tabela das Runas do Futhark Antigo</h3>
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Símbolo</th>
+            <th>Nome da Runa</th>
+            <th>Significado / Interpretação</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>ᚠ</td><td>Fehu</td><td>Riqueza, prosperidade, fortuna material</td></tr>
+          <tr><td>ᚢ</td><td>Uruz</td><td>Força, coragem, vitalidade, saúde física</td></tr>
+          <tr><td>ᚦ</td><td>Thurisaz</td><td>Proteção, desafio, reação a obstáculos</td></tr>
+          <tr><td>ᚩ</td><td>Ansuz</td><td>Comunicação, sabedoria, inspiração divina</td></tr>
+          <tr><td>ᚱ</td><td>Raido</td><td>Viagem, movimento, jornada física ou espiritual</td></tr>
+          <tr><td>ᚲ</td><td>Kaunan / Kenaz</td><td>Conhecimento, criatividade, iluminação</td></tr>
+          <tr><td>ᚷ</td><td>Gebo</td><td>Doação, troca, parceria, equilíbrio entre dar e receber</td></tr>
+          <tr><td>ᚹ</td><td>Wunjo</td><td>Alegria, harmonia, realização, satisfação</td></tr>
+          <tr><td>ᚺ / ᚻ</td><td>Hagalaz</td><td>Ruptura, mudanças súbitas, forças naturais incontroláveis</td></tr>
+          <tr><td>ᚾ</td><td>Nauthiz</td><td>Necessidade, resistência, aprendizado através de dificuldade</td></tr>
+          <tr><td>ᛁ</td><td>Isa</td><td>Estagnação, pausa, reflexão, autocontrole</td></tr>
+          <tr><td>ᛃ</td><td>Jera</td><td>Ciclos, colheita, recompensa de esforços passados</td></tr>
+          <tr><td>ᛇ</td><td>Eihwaz</td><td>Proteção, resistência, conexão espiritual profunda</td></tr>
+          <tr><td>ᛈ</td><td>Perthro</td><td>Mistério, destino, revelação oculta, magia</td></tr>
+          <tr><td>ᛉ</td><td>Algiz</td><td>Proteção, defesa, conexão espiritual, aviso divino</td></tr>
+          <tr><td>ᛋ</td><td>Sowilo</td><td>Sucesso, vitória, energia do sol, clareza</td></tr>
+          <tr><td>ᛏ</td><td>Tiwaz</td><td>Justiça, coragem, liderança, honra</td></tr>
+          <tr><td>ᛒ</td><td>Berkana</td><td>Crescimento, fertilidade, regeneração, renascimento</td></tr>
+          <tr><td>ᛖ</td><td>Ehwaz</td><td>Movimento, progresso, parceria, fidelidade</td></tr>
+          <tr><td>ᛗ</td><td>Mannaz</td><td>Humanidade, sociedade, autoconsciência, relações sociais</td></tr>
+          <tr><td>ᛚ</td><td>Laguz</td><td>Água, intuição, emoções, fluxo da vida</td></tr>
+          <tr><td>ᛝ</td><td>Ingwaz</td><td>Fertilidade, potencial criativo, novos começos</td></tr>
+          <tr><td>ᛟ</td><td>Othala</td><td>Herança, lar, ancestralidade, estabilidade</td></tr>
+          <tr><td>ᛞ</td><td>Dagaz</td><td>Clareza, despertar, transformação, novos horizontes</td></tr>
+        </tbody>
+      </table>
+
+      <h3>O Jogo das Runas e Tiragens</h3>
+      <ul>
+        <li><strong>Tirada simples:</strong> uma única runa para orientação direta sobre uma questão específica.</li>
+        <li><strong>Três runas:</strong> leitura de passado, presente e futuro (ou mente, corpo e espírito).</li>
+        <li><strong>Círculo ou Mandala rúnica:</strong> interpretação guiada pela posição relativa das runas lançadas.</li>
+      </ul>
+
+      <h3>Galdr, Seiðr e Stafir</h3>
+      <p>
+      <strong>Galdr</strong> (plural <em>galdrar</em>) vem do verbo <em>gala</em> (“entoar feitiços”) e envolvia
+      cânticos compostos em métrica própria (<em>galdralag</em>), muitas vezes acompanhando o entalhe de runas.
+      Já o <strong>Seiðr</strong> era conduzido por <em>völvas</em>, <em>seiðkonur</em> e <em>seiðmenn</em> em
+      estados de transe voltados à vidência, cura e influência espiritual.
+      </p>
+
+      <p>
+      Na tradição islandesa posterior, os <strong>Stafir</strong> são selos e símbolos mágicos preservados em
+      manuscritos medievais — sendo o mais célebre o <em>Vegvísir</em> (“compasso mágico”), talismã de orientação
+      e proteção.
+      </p>
 
     `
 });
-
-

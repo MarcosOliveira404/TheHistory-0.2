@@ -38,22 +38,86 @@ function inicializarSeletorTema() {
   });
 }
 
-// ---------- Categorias do Acervo ----------
+// ---------- Categorias e Palavras-Chave do Acervo ----------
 const CATEGORIAS = [
   "Civilizações e Povos",
   "Religiões e Filosofia",
   "História Medieval e Moderna",
   "Ciências e Tecnologia",
+  "Programação e Sistemas",
   "Outros"
 ];
 
+const PALAVRAS_CHAVE_POR_CATEGORIA = {
+  "Civilizações e Povos": [
+    "mesopotamia", "sumeria", "babilonia", "assiria", "hamurabi",
+    "grecia", "atenas", "esparta", "filosofia grega", "mitologia grega",
+    "vikings", "norse", "odin", "thor", "valhalla", "drakkar",
+    "celtas", "druidas", "samhain", "stonehenge",
+    "havai", "hawaii", "polinesia", "aloha", "vulcao",
+    "japao", "samurai", "xogum", "ninja", "kanji", "haicai",
+    "egito", "farao", "piramides", "nilo"
+  ],
+  "Religiões e Filosofia": [
+    "budismo", "buda", "siddhartha", "dharma", "karma", "nirvana", "zen",
+    "siberia", "xamanismo", "xama", "animismo", "totem", "sakha", "yakut",
+    "wicca", "paganismo", "bruxaria", "gardner", "sabbat", "esbat", "lei triplice",
+    "filosofia", "espiritualidade", "etica", "mitologia"
+  ],
+  "História Medieval e Moderna": [
+    "cruzadas", "templarios", "ordem do templo", "jerusalem", "saladino", "urbano ii",
+    "piratas", "corsarios", "barba negra", "caribe", "nassau", "jolly roger",
+    "primeira guerra", "guerra mundial", "trincheiras", "versalhes", "entente", "alianca",
+    "idade media", "feudalismo", "imperio"
+  ],
+  "Ciências e Tecnologia": [
+    "fisica", "mecanica", "newton", "relatividade", "energia", "optica",
+    "quimica", "atomo", "dalton", "thomson", "rutherford", "elementos", "tabela periodica",
+    "bomba nuclear", "nuclear", "uranio", "fissao", "fusao", "hiroshima", "nagasaki",
+    "ciencia", "laboratorio", "experimento"
+  ],
+  "Programação e Sistemas": [
+    "programacao", "codigo", "algoritmo", "estrutura de dados", "logica",
+    "sistemas", "sistema operacional", "processos", "threads", "concorrencia",
+    "banco de dados", "sql", "modelagem", "relacional", "acid", "indice",
+    "redes", "api", "arquitetura", "distribuido", "observabilidade", "linux", "software"
+  ]
+};
+
+const PALAVRAS_CHAVE_POR_ID = {
+  1: ["budismo", "buda", "dharma", "karma", "nirvana", "zen"],
+  2: ["mesopotamia", "babilonia", "sumeria", "hamurabi", "cuneiforme"],
+  3: ["grecia", "atenas", "esparta", "socrates", "platao", "aristoteles"],
+  4: ["vikings", "norse", "odin", "thor", "runas", "drakkar"],
+  5: ["siberia", "xamanismo", "animismo", "totem", "sakha", "yakut"],
+  6: ["celtas", "druidas", "gauleses", "folclore"],
+  7: ["havai", "hawaii", "polinesia", "ilhas", "vulcoes"],
+  8: ["wicca", "gardner", "bruxaria", "sabbat", "esbat", "neopaganismo"],
+  9: ["cruzadas", "templarios", "jerusalem", "saladino", "medieval"],
+  10: ["piratas", "barba negra", "corsarios", "caribe", "jolly roger"],
+  11: ["primeira guerra", "1914", "1918", "trincheiras", "versalhes", "entente"],
+  12: ["japao", "samurai", "xogum", "lendas", "contos", "edo"],
+  13: ["programacao", "sistemas", "algoritmos", "sql", "dados", "arquitetura", "redes"],
+  15: ["fisica", "mecanica", "cinematica", "dinamica", "leis de newton"],
+  17: ["quimica", "atomo", "dalton", "thomson", "rutherford", "modelos atomicos"],
+  18: ["bomba nuclear", "nuclear", "fissao", "manhattan", "hiroshima", "nagasaki"]
+};
+
 let categoriaAtiva = "Todos";
+
+function normalizarTexto(texto) {
+  return String(texto || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
 
 // Identifica a categoria mesmo sem alterar os arquivos em Livros/*.js
 function obterCategoria(livro) {
   if (livro.categoria) return livro.categoria;
 
-  const titulo = (livro.titulo || "").toLowerCase();
+  const titulo = normalizarTexto(livro.titulo);
 
   if (
     titulo.includes("mesopot") ||
@@ -87,9 +151,7 @@ function obterCategoria(livro) {
   }
 
   if (
-    titulo.includes("físic") ||
     titulo.includes("fisic") ||
-    titulo.includes("químic") ||
     titulo.includes("quimic") ||
     titulo.includes("bomba") ||
     titulo.includes("nuclear")
@@ -97,7 +159,36 @@ function obterCategoria(livro) {
     return "Ciências e Tecnologia";
   }
 
+  if (
+    titulo.includes("programacao") ||
+    titulo.includes("sistemas") ||
+    titulo.includes("algoritm") ||
+    titulo.includes("banco de dados") ||
+    titulo.includes("modelagem") ||
+    titulo.includes("redes") ||
+    titulo.includes("arquitetura")
+  ) {
+    return "Programação e Sistemas";
+  }
+
   return "Outros";
+}
+
+function obterPalavrasChave(livro, categoria) {
+  const extrasId = PALAVRAS_CHAVE_POR_ID[Number(livro.id)] || [];
+  const extrasCat = PALAVRAS_CHAVE_POR_CATEGORIA[categoria] || [];
+  const extrasLivro = Array.isArray(livro.palavrasChave) ? livro.palavrasChave : [];
+
+  return [
+    livro.titulo || "",
+    categoria || "",
+    `id ${livro.id}`,
+    ...extrasId,
+    ...extrasCat,
+    ...extrasLivro
+  ]
+    .map(normalizarTexto)
+    .filter(Boolean);
 }
 
 // ---------- Criar botão de filtro ----------
@@ -187,15 +278,18 @@ function renderLivros(lista) {
 
 // ---------- Aplicar Busca + Filtro ----------
 function aplicarFiltros() {
-  const termo = search ? search.value.trim().toLowerCase() : "";
+  const termoNormalizado = search ? normalizarTexto(search.value) : "";
+  const tokens = termoNormalizado ? termoNormalizado.split(/\s+/) : [];
 
   const filtrados = livros.filter(l => {
     const cat = obterCategoria(l);
     const bateCategoria = categoriaAtiva === "Todos" || cat === categoriaAtiva;
-    const bateTexto =
-      (l.titulo || "").toLowerCase().includes(termo) ||
-      cat.toLowerCase().includes(termo);
-    return bateCategoria && bateTexto;
+    if (!bateCategoria) return false;
+
+    if (!tokens.length) return true;
+
+    const palavras = obterPalavrasChave(l, cat);
+    return tokens.every(token => palavras.some(item => item.includes(token)));
   });
 
   renderLivros(filtrados);
@@ -278,8 +372,6 @@ function iniciarLeitorLivro(livro) {
     const temp = document.createElement("div");
     temp.innerHTML = htmlOriginal;
 
-    // Desembrulha wrapper único (ex.: <div class="quimica-style">) para fatiar por <h2>
-    // e reaplica as classes em cada página sem perder o tema/estilo do livro.
     let wrapperClasses = "";
     let raiz = temp;
 
@@ -598,7 +690,6 @@ function iniciarLeitorLivro(livro) {
       conteudoLivro.innerHTML = livro.conteudo;
       ativarTermos();
 
-      // Preserva o capítulo atual ao alternar de Páginas para Rolagem
       const offsetCapa = livro.capa ? 1 : 0;
       const idxCapitulo = Math.max(0, paginaAtual - offsetCapa);
       const headings = conteudoLivro.querySelectorAll("h2");
