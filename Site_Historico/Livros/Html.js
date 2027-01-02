@@ -2,10 +2,10 @@ livros.push({
   id: 14,
   titulo: "Fase 1: Fundamentos do HTML (Livro Didático)",
   categoria: "Programação e Sistemas",
-  capa: "capas/HTML/Html.jpeg",
+  capa: "capas/HTML/Html.jpg",
   conteudo: `
 
-    <img src="capas/HTML/Html.jpeg" alt="Estrutura do documento HTML, hierarquia semântica, mídia e tabelas" class="img-esquerda">
+    <img src="capas/HTML/Html.jpg" alt="Estrutura do documento HTML, hierarquia semântica, mídia e tabelas" class="img-esquerda">
 
     <p>
     Bem-vindo à <strong>Fase 1</strong> da sua formação web. Antes de cores, animações ou lógica de

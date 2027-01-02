@@ -2,10 +2,10 @@ livros.push({
   id: 16,
   titulo: "CSS: História, Arquitetura e Uso na Web",
   categoria: "Programação e Sistemas",
-  capa: "capas/Css/Css.jpeg",
+  capa: "capas/Css/Css.jpg",
   conteudo: `
 
-    <img src="capas/Css/Css.jpeg" alt="Arquitetura de folhas de estilo CSS, cascata visual e layout web" class="img-esquerda">
+    <img src="capas/Css/Css.jpg" alt="Arquitetura de folhas de estilo CSS, cascata visual e layout web" class="img-esquerda">
 
     <!-- ================= CAPÍTULO 01 ================= -->
 

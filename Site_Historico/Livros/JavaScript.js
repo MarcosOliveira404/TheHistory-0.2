@@ -2,10 +2,10 @@ livros.push({
   id: 19,
   titulo: "JavaScript: História, Motor de Execução e Uso na Web",
   categoria: "Programação e Sistemas",
-  capa: "capas/JavaScript/JavaScript.jpeg",
+  capa: "capas/JavaScript/JavaScript.jpg",
   conteudo: `
 
-    <img src="capas/JavaScript/JavaScript.jpeg" alt="Arquitetura do JavaScript, loop de eventos e ecossistema web" class="img-esquerda">
+    <img src="capas/JavaScript/JavaScript.jpg" alt="Arquitetura do JavaScript, loop de eventos e ecossistema web" class="img-esquerda">
 
     <!-- ================= CAPÍTULO 01 ================= -->
 
